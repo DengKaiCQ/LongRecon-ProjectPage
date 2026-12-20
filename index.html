@@ -6,16 +6,17 @@
   <meta name="description" content="LongRecon is a benchmark for evaluating camera trajectories and scene geometry over continuous, kilometer-scale aerial recordings.">
   <title>LongRecon Benchmark</title>
   <link rel="icon" type="image/svg+xml" sizes="any" href="./favicon.svg">
-  <link rel="stylesheet" href="./assets/site.css?v=5a691a0399">
+  <link rel="stylesheet" href="./assets/site.css?v=fdb24261f1">
   <script defer src="./assets/viewer.js?v=09237cbab7"></script>
   <script defer src="./assets/layer-picker.js?v=feca742e84"></script>
   <script defer src="./assets/dmpe.js?v=710c05d7a9"></script>
   <script defer src="./assets/dmpe-reduction.js?v=d814d0ad49"></script>
-  <script defer src="./assets/trajectory-complexity.js?v=48ddc9935f"></script>
+  <script defer src="./assets/trajectory-complexity.js?v=f969a90cdf"></script>
   <script defer src="./assets/sequence-count.js?v=bec85300cb"></script>
-  <script defer src="./assets/scroll-motion.js?v=a48c90cd29"></script>
+  <script defer src="./assets/scroll-motion.js?v=10c51dda65"></script>
   <script defer src="./assets/chapter-nav.js?v=7b2010ae51"></script>
   <script defer src="./assets/dataset-downloads.js"></script>
+  <script defer src="./assets/citation-copy.js?v=3068ebcad9"></script>
 </head>
 <body>
   <svg class="icon-sprite" aria-hidden="true" focusable="false">
@@ -1409,7 +1410,10 @@
         <h2 id="citation-heading">Citation</h2>
         <p>If you find our work useful in your research, please consider citing it:</p>
       </div>
-      <p class="citation-placeholder">Oops, working on it :)</p>
+      <div class="citation-box is-placeholder">
+        <pre class="citation-text" id="citation-text">Oops, working on it :)</pre>
+        <button class="button button-secondary citation-copy" id="copy-citation" type="button" disabled>Copy citation</button>
+      </div>
     </section>
   </main>
 

@@ -25,6 +25,40 @@
     };
   }
 
+  function currentTooltipTranslate(tooltip) {
+    const value = getComputedStyle(tooltip).translate;
+    if (!value || value === "none") return [0, 0];
+    const [x, y] = value.split(/\s+/);
+    return [parseFloat(x) || 0, parseFloat(y) || 0];
+  }
+
+  function resetTooltipShift(tooltip) {
+    tooltip._shiftAnimation?.cancel();
+    tooltip._shiftAnimation = null;
+  }
+
+  function shiftTooltip(tooltip, left, top) {
+    const oldLeft = parseFloat(tooltip.style.left) || 0;
+    const oldTop = parseFloat(tooltip.style.top) || 0;
+    const [currentX, currentY] = currentTooltipTranslate(tooltip);
+    const offsetX = currentX + oldLeft - left;
+    const offsetY = currentY + oldTop - top;
+    tooltip._shiftAnimation?.cancel();
+    tooltip.style.left = `${left}px`;
+    tooltip.style.top = `${top}px`;
+    const animation = tooltip.animate(
+      [
+        {translate: `${offsetX}px ${offsetY}px`},
+        {translate: "0px 0px"},
+      ],
+      {duration: 180, easing: "cubic-bezier(.2,.7,.25,1)"},
+    );
+    animation.onfinish = () => {
+      if (tooltip._shiftAnimation === animation) tooltip._shiftAnimation = null;
+    };
+    tooltip._shiftAnimation = animation;
+  }
+
   function placeTooltip(svg, tooltip, point) {
     const svgRect = svg.getBoundingClientRect();
     const box = svg.parentElement.getBoundingClientRect();
@@ -35,11 +69,21 @@
     const gap = 10;
     const tipWidth = tooltip.offsetWidth;
     const tipHeight = tooltip.offsetHeight;
-    const beside = x + gap + tipWidth <= box.width - padding ? x + gap : x - gap - tipWidth;
+    const besideRight = x + gap + tipWidth <= box.width - padding;
+    const side = besideRight ? "right" : "left";
+    const wasVisible = tooltip.classList.contains("is-visible");
+    const previousSide = tooltip.dataset.side;
+    const beside = besideRight ? x + gap : x - gap - tipWidth;
     const left = Math.max(padding, Math.min(box.width - tipWidth - padding, beside));
     const top = Math.max(padding, Math.min(box.height - tipHeight - padding, y - tipHeight / 2));
-    tooltip.style.left = `${left}px`;
-    tooltip.style.top = `${top}px`;
+    if (!wasVisible) resetTooltipShift(tooltip);
+    if (wasVisible && previousSide && previousSide !== side) {
+      shiftTooltip(tooltip, left, top);
+    } else {
+      tooltip.style.left = `${left}px`;
+      tooltip.style.top = `${top}px`;
+    }
+    tooltip.dataset.side = side;
     tooltip.classList.add("is-visible");
   }
 
@@ -212,6 +256,7 @@
   }
 
   function hideCDF() {
+    resetTooltipShift(cdfTip);
     cdfTip.classList.remove("is-visible");
     hideCdfGeometry();
   }
@@ -236,18 +281,74 @@
   const seqHeading = element("strong", "complexity-tooltip-heading");
   const seqElevation = element("div", "complexity-tooltip-metric");
   const seqTravel = element("div", "complexity-tooltip-metric");
-  scatterTip.append(seqHeading, seqElevation, seqTravel);
+  const seqContent = element("div", "complexity-tooltip-content");
+  const seqStack = element("div", "complexity-tooltip-stack");
+  seqContent.append(seqHeading, seqElevation, seqTravel);
+  seqStack.append(seqContent);
+  scatterTip.append(seqStack);
   let activeSample = -1;
+  let sampleContentAnimation = null;
+  let sampleGhost = null;
+
+  function fillSample(index) {
+    const {dataset, sequence, elevation, travel} = samples[index];
+    seqHeading.textContent = `${dataset} · ${sequence}`;
+    seqElevation.textContent = elevation;
+    seqTravel.textContent = `${travel.replace(" at ", " of travel at ")}`;
+  }
+
+  function removeSampleGhost() {
+    if (sampleGhost) {
+      sampleGhost.remove();
+      sampleGhost = null;
+    }
+  }
+
+  function setSampleContent(index, animate) {
+    const animateContent = animate && !reducedMotion.matches;
+    if (animateContent && !sampleGhost) {
+      const ghost = seqContent.cloneNode(true);
+      ghost.classList.add("complexity-tooltip-content-ghost");
+      ghost.setAttribute("aria-hidden", "true");
+      seqStack.append(ghost);
+      sampleGhost = ghost;
+      ghost.animate(
+        [
+          {opacity: 1, transform: "translateY(0)"},
+          {opacity: 0, transform: "translateY(-4px)"},
+        ],
+        {duration: 140, easing: "ease-out"},
+      ).onfinish = () => {
+        if (sampleGhost === ghost) {
+          ghost.remove();
+          sampleGhost = null;
+        }
+      };
+    }
+    fillSample(index);
+    if (animateContent) {
+      sampleContentAnimation?.cancel();
+      sampleContentAnimation = seqContent.animate(
+        [
+          {opacity: .2, transform: "translateY(4px)"},
+          {opacity: 1, transform: "translateY(0)"},
+        ],
+        {duration: 180, easing: "cubic-bezier(.2,.7,.25,1)"},
+      );
+    } else {
+      sampleContentAnimation?.cancel();
+      sampleContentAnimation = null;
+      removeSampleGhost();
+    }
+  }
 
   function showSample(index) {
     if (activeSample !== index) {
+      const switching = activeSample !== -1 && scatterTip.classList.contains("is-visible");
       samples[activeSample]?.marker.classList.remove("is-inspected");
       activeSample = index;
-      const {marker, dataset, sequence, elevation, travel} = samples[index];
-      marker.classList.add("is-inspected");
-      seqHeading.textContent = `${dataset} · ${sequence}`;
-      seqElevation.textContent = elevation;
-      seqTravel.textContent = `${travel.replace(" at ", " of travel at ")}`;
+      samples[index].marker.classList.add("is-inspected");
+      setSampleContent(index, switching);
     }
     placeTooltip(scatter, scatterTip, samples[index]);
   }
@@ -255,6 +356,10 @@
   function hideSample() {
     samples[activeSample]?.marker.classList.remove("is-inspected");
     activeSample = -1;
+    sampleContentAnimation?.cancel();
+    sampleContentAnimation = null;
+    removeSampleGhost();
+    resetTooltipShift(scatterTip);
     scatterTip.classList.remove("is-visible");
   }
 

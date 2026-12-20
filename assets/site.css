@@ -439,6 +439,9 @@ h1, h2, h3 { font-family: var(--display); }
 .complexity-tooltip-values > .cg-longrecon :is(dt, dd) { color: var(--series-color); font-weight: 750; }
 .complexity-tooltip-dot { flex: none; width: .43rem; height: .43rem; border-radius: 50%; background: var(--series-color); }
 .complexity-tooltip-metric { color: var(--muted); font-variant-numeric: tabular-nums; }
+.complexity-tooltip-stack { display: grid; }
+.complexity-tooltip-stack > * { grid-area: 1 / 1; min-width: 0; }
+.complexity-tooltip-content-ghost { pointer-events: none; user-select: none; }
 .complexity-gridline, .complexity-threshold { stroke: #ded5bd; stroke-width: 1; }
 .complexity-threshold { stroke: #aaa18a; stroke-dasharray: 4 4; }
 .complexity-axis { fill: none; stroke: #a29677; stroke-width: 1; }
@@ -560,7 +563,10 @@ h1, h2, h3 { font-family: var(--display); }
 
 .cloud-note { margin: .85rem 0 0; max-width: 92ch; color: var(--muted); font-size: .85rem; line-height: 1.55; }
 .footnote { margin: 1rem 0 0; max-width: 96ch; line-height: 1.55; font-size: .8rem; }
-.citation-placeholder { margin: 0; padding: 1rem 1.2rem; border: 1px dashed var(--line); border-radius: 10px; background: var(--warm-panel); color: var(--muted); font-family: var(--mono); font-size: .88rem; line-height: 1.5; }
+.citation-box { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1rem; padding: 1rem 1.2rem; border: 1px solid var(--line); border-radius: 10px; background: var(--warm-panel); }
+.citation-box.is-placeholder { border-style: dashed; }
+.citation-text { flex: 1 1 16rem; min-width: 0; margin: 0; color: var(--muted); font-family: var(--mono); font-size: .9rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.citation-copy { flex: none; width: 6.8rem; min-height: 34px; padding: .4rem .6rem; font-size: .82rem; }
 .comparison { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
 .comparison-table {
   min-width: 0; padding: .5rem .88rem 1rem; border: 1px solid var(--line); border-radius: 10px; background: var(--warm-panel);
@@ -825,7 +831,7 @@ h1, h2, h3 { font-family: var(--display); }
 .video-showcase,
 .illustration,
 .complexity-card,
-.citation-placeholder,
+.citation-box,
 .comparison-table,
 .sequence-table-wrap,
 .evaluation-cost-card,

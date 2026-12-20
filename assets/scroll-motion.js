@@ -8,7 +8,7 @@
       main .section-head > :is(h2, h3, p),
       .explorer, .video-showcase, .comparison-table, .sequence-table-wrap,
       .illustration-grid > .illustration, .complexity-card,
-      .evaluation-cost-card, .dmpe-demo, .citation-placeholder
+      .evaluation-cost-card, .dmpe-demo, .citation-box
     `);
 
     function markPending(target, aboveViewport) {
