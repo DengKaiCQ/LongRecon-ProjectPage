@@ -192,7 +192,7 @@ h1, h2, h3 { font-family: var(--display); }
 .icon-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 .icon { width: 1.05em; height: 1.05em; flex: none; fill: currentColor; vertical-align: -.16em; margin-right: .35em; }
 .button .icon { margin-right: 0; vertical-align: 0; }
-.quick-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); max-width: 860px; gap: 1rem; margin: clamp(2.2rem,6vh,4.3rem) 0 0; padding: 1.12rem 0 1.45rem; border-top: 1px solid #665c3a45; }
+.quick-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); max-width: 860px; gap: 1rem; margin: clamp(1.2rem,2.5vh,1.8rem) 0 0; padding: 1.12rem 0 1.45rem; border-top: 1px solid #665c3a45; }
 .quick-stats div { display: flex; flex-direction: column; gap: .2rem; }
 .quick-stats dd { margin: 0; font-family: var(--display); letter-spacing: -.045em; font-variant-numeric: tabular-nums; font-weight: 670; font-size: clamp(1.4rem, 4vw, 2.5rem); line-height: 1; }
 .quick-stats .quick-stat-unit { font-size: .65em; font-weight: 520; letter-spacing: 0; }
@@ -575,6 +575,16 @@ h1, h2, h3 { font-family: var(--display); }
 .sequence-details-block { margin-top: clamp(1.5rem, 3vw, 2.25rem); }
 .sequence-details-title { margin: 0; font-size: clamp(1.2rem, 2vw, 1.6rem); font-weight: 665; line-height: 1.2; letter-spacing: -.02em; }
 .sequence-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--warm-panel); }
+.sequence-table-note { max-width: 52rem; margin: .75rem auto 0; }
+.hero-related { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem .9rem; margin: .85rem 0 0; color: var(--muted); font-size: .8rem; line-height: 1.4; }
+.hero-related-label { color: var(--muted); font-weight: 650; }
+.hero-related a { display: inline-flex; align-items: center; gap: .28rem; color: var(--accent); text-decoration: underline; text-decoration-color: #7d8967; text-underline-offset: .2em; }
+.hero-related a:hover { text-decoration-color: currentColor; }
+.hero-related .icon { width: .95em; height: .95em; margin: 0; vertical-align: 0; }
+.footer-related { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .85rem; }
+.footer-related-label { font-weight: 650; }
+.footer-related a { display: inline-flex; align-items: center; gap: .28rem; }
+.footer-related .icon { width: .95em; height: .95em; margin: 0; vertical-align: 0; }
 .sequence-table { width: 100%; min-width: 50rem; table-layout: fixed; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .sequence-table th, .sequence-table td { padding: .57rem .4rem; text-align: center; border-top: 1px solid var(--line); font-size: .8rem; white-space: nowrap; }
 .sequence-table th:first-child { width: 6.8rem; }
