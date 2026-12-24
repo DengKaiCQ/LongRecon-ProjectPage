@@ -89,10 +89,7 @@
       if (event.pointerType !== "touch") inspect(event);
     });
     svg.addEventListener("pointerleave", (event) => {
-      if (event.pointerType === "touch") return;
-      const next = event.relatedTarget;
-      if (next instanceof Node && tooltip.contains(next)) return;
-      hide();
+      if (event.pointerType !== "touch") hide();
     });
     svg.addEventListener("click", (event) => {
       if (event.detail) inspect(event);
@@ -106,11 +103,7 @@
       }
     });
     document.addEventListener("pointerdown", (event) => {
-      if (!svg.contains(event.target) && !tooltip.contains(event.target)) hide();
-    });
-    tooltip.addEventListener("pointerleave", (event) => {
-      const next = event.relatedTarget;
-      if (!(next instanceof Node && svg.contains(next))) hide();
+      if (!svg.contains(event.target)) hide();
     });
   }
 
@@ -206,10 +199,6 @@
     svg.addEventListener("click", (event) => {
       if (event.button !== 0 || activePoint < 0) return;
       if (event.target instanceof Element && event.target.closest(".progression-link")) return;
-      openActive();
-    });
-    tooltip.addEventListener("click", (event) => {
-      if (event.button !== 0 || activePoint < 0) return;
       openActive();
     });
 

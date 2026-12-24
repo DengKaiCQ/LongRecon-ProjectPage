@@ -516,7 +516,7 @@ h1, h2, h3 { font-family: var(--display); }
 .progression-legend-mark.is-excluded::before { transform: translate(-50%, -50%) rotate(45deg); }
 .progression-legend-mark.is-excluded::after { transform: translate(-50%, -50%) rotate(-45deg); }
 .progression-tooltip-best { margin-top: .15rem; color: var(--series-color); font-size: .73rem; font-weight: 700; }
-.progression-tooltip { pointer-events: auto; }
+.progression-tooltip { -webkit-backdrop-filter: blur(3px) saturate(140%); backdrop-filter: blur(3px) saturate(140%); }
 .progression-tooltip-hint { display: block; margin-top: .2rem; color: var(--muted); font-size: .68rem; font-weight: 600; }
 .footer { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.4rem; padding-block: 1.15rem calc(var(--footer-tail) + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
 .footer .wordmark { color: var(--ink); }
