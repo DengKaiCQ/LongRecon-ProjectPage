@@ -89,7 +89,10 @@
       if (event.pointerType !== "touch") inspect(event);
     });
     svg.addEventListener("pointerleave", (event) => {
-      if (event.pointerType !== "touch") hide();
+      if (event.pointerType === "touch") return;
+      const next = event.relatedTarget;
+      if (next instanceof Node && tooltip.contains(next)) return;
+      hide();
     });
     svg.addEventListener("click", (event) => {
       if (event.detail) inspect(event);
@@ -103,7 +106,11 @@
       }
     });
     document.addEventListener("pointerdown", (event) => {
-      if (!svg.contains(event.target)) hide();
+      if (!svg.contains(event.target) && !tooltip.contains(event.target)) hide();
+    });
+    tooltip.addEventListener("pointerleave", (event) => {
+      const next = event.relatedTarget;
+      if (!(next instanceof Node && svg.contains(next))) hide();
     });
   }
 
@@ -120,8 +127,11 @@
         y: Number(group.dataset.y),
         method: group.dataset.method,
         date: group.dataset.dateLabel,
-        value: group.dataset.value,
+        value: group.dataset.value || "",
         record: group.dataset.record === "1",
+        excluded: group.dataset.excluded === "1",
+        reason: group.dataset.reason || "",
+        link: group.closest(".progression-link")?.getAttribute("href") || "",
       };
     }).sort((a, b) => a.x - b.x || a.y - b.y);
     if (!points.length) continue;
@@ -132,15 +142,17 @@
     const valueLine = element("div", "complexity-tooltip-metric");
     const bestLine = element("div", "progression-tooltip-best");
     bestLine.textContent = "New best so far";
-    tooltip.replaceChildren(heading, dateLine, valueLine, bestLine);
+    const tooltipHint = element("span", "progression-tooltip-hint", "Click to open ↗");
+    tooltip.replaceChildren(heading, dateLine, valueLine, bestLine, tooltipHint);
 
     let activePoint = -1;
 
     function fillTooltip(point) {
       heading.textContent = point.method;
       dateLine.textContent = `arXiv submission · ${point.date}`;
-      valueLine.textContent = `${metric} · ${point.value}`;
+      valueLine.textContent = point.excluded ? `Excluded · ${point.reason}` : `${metric} · ${point.value}`;
       bestLine.hidden = !point.record;
+      tooltipHint.hidden = !point.link;
     }
 
     function showPoint(index) {
@@ -161,6 +173,14 @@
     }
 
     function inspect(event) {
+      const hit = event.target instanceof Element ? event.target.closest(".progression-datum") : null;
+      if (hit) {
+        const index = points.findIndex((point) => point.group === hit);
+        if (index >= 0) {
+          showPoint(index);
+          return;
+        }
+      }
       const pointer = toChartPoint(svg, event);
       const rect = svg.getBoundingClientRect();
       const scaleX = rect.width / svg.viewBox.baseVal.width;
@@ -178,9 +198,30 @@
       else showPoint(nearest);
     }
 
+    function openActive() {
+      const link = points[activePoint]?.group.closest(".progression-link");
+      if (link) window.open(link.getAttribute("href"), "_blank", "noopener,noreferrer");
+    }
+
+    svg.addEventListener("click", (event) => {
+      if (event.button !== 0 || activePoint < 0) return;
+      if (event.target instanceof Element && event.target.closest(".progression-link")) return;
+      openActive();
+    });
+    tooltip.addEventListener("click", (event) => {
+      if (event.button !== 0 || activePoint < 0) return;
+      openActive();
+    });
+
     bindInspection(svg, tooltip, inspect, hide, (step) => {
       const next = Math.max(0, Math.min(points.length - 1, activePoint < 0 ? 0 : activePoint + step));
       showPoint(next);
+    });
+    svg.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" && activePoint >= 0) {
+        event.preventDefault();
+        openActive();
+      }
     });
   }
 })();
