@@ -1420,7 +1420,7 @@
     <section class="section shell progress-section" id="leaderboard" aria-labelledby="leaderboard-heading">
       <div class="section-head">
         <h2 id="leaderboard-heading">Leaderboard</h2>
-        <p>LongRecon performance by arXiv submission date. Each point averages eight unflagged sequence scores (Seq-01–08); for method–backbone pairs we use the later arXiv v1 date. Panels (a) and (b) require at least 99% mean Coverage. Higher δ₁ and lower RMSE are better. Curves connect successive best results (open circles) as visual guides. Grey crosses mark excluded submissions; hover over a point or cross to inspect it.</p>
+        <p>LongRecon performance by arXiv submission date. Each point averages ten unflagged sequence scores (Seq-01–10). Dates are arXiv v1 submission dates, except for VGGT-Long (π³) and VGGT-Long (DA3), which use their public code-release dates. Panels (a) and (b) require at least 99% mean Coverage. Higher δ₁ and lower RMSE are better. Curves connect successive best results (open circles) as visual guides. Grey crosses mark failed or excluded submissions; hover over a point or cross to inspect it.</p>
       </div>
       <ul class="progression-legend" aria-label="Chart legend">
         <li><span class="progression-legend-mark is-submission" aria-hidden="true"></span>Submission</li>
@@ -1430,368 +1430,214 @@
       <div class="complexity-grid progression-grid">
         <figure class="complexity-card progression-card progression-dmpe">
           <div class="complexity-plot">
-<svg id="progress-dmpe-rmse" class="progression-chart" data-tooltip="progress-dmpe-rmse-tooltip" data-metric="DMPE RMSE" viewBox="0 0 484 288" role="img" aria-label="(a) DMPE RMSE (m) ↓ over arXiv submission date">
-<desc>Each point averages eight unflagged sequence scores (Seq-01–08). Open circles mark successive best results. Grey crosses mark excluded submissions. Hover over a point or cross, or focus the chart and use the left and right arrow keys to inspect a submission.</desc>
+<svg id="progress-dmpe-delta" class="progression-chart" data-tooltip="progress-dmpe-delta-tooltip" data-metric="DMPE δ₁" viewBox="0 0 484 288" role="img" aria-label="(a) DMPE δ₁ (%) ↑ over arXiv submission date">
+<desc>Each point averages ten unflagged sequence scores (Seq-01–10). Open circles mark successive best results. Grey crosses mark failed or excluded submissions. Hover over a point or cross, or focus the chart and use the left and right arrow keys to inspect a submission.</desc>
 <rect class="progression-hit" x="60" y="22" width="399" height="194" fill="transparent"/>
-<line class="complexity-gridline" x1="60" y1="195.21" x2="459" y2="195.21"/>
-<text class="complexity-tick" x="51" y="199.21" text-anchor="end">30</text>
-<line class="complexity-gridline" x1="60" y1="153.64" x2="459" y2="153.64"/>
-<text class="complexity-tick" x="51" y="157.64" text-anchor="end">60</text>
-<line class="complexity-gridline" x1="60" y1="112.07" x2="459" y2="112.07"/>
-<text class="complexity-tick" x="51" y="116.07" text-anchor="end">90</text>
-<line class="complexity-gridline" x1="60" y1="70.5" x2="459" y2="70.5"/>
-<text class="complexity-tick" x="51" y="74.5" text-anchor="end">120</text>
-<line class="complexity-gridline" x1="60" y1="28.93" x2="459" y2="28.93"/>
-<text class="complexity-tick" x="51" y="32.93" text-anchor="end">150</text>
+<line class="complexity-gridline" x1="60" y1="204.39" x2="459" y2="204.39"/>
+<text class="complexity-tick" x="51" y="208.39" text-anchor="end">0</text>
+<line class="complexity-gridline" x1="60" y1="171.23" x2="459" y2="171.23"/>
+<text class="complexity-tick" x="51" y="175.23" text-anchor="end">1</text>
+<line class="complexity-gridline" x1="60" y1="138.07" x2="459" y2="138.07"/>
+<text class="complexity-tick" x="51" y="142.07" text-anchor="end">2</text>
+<line class="complexity-gridline" x1="60" y1="104.91" x2="459" y2="104.91"/>
+<text class="complexity-tick" x="51" y="108.91" text-anchor="end">3</text>
+<line class="complexity-gridline" x1="60" y1="71.74" x2="459" y2="71.74"/>
+<text class="complexity-tick" x="51" y="75.74" text-anchor="end">4</text>
+<line class="complexity-gridline" x1="60" y1="38.58" x2="459" y2="38.58"/>
+<text class="complexity-tick" x="51" y="42.58" text-anchor="end">5</text>
 <path class="complexity-axis" d="M60 216v5"/>
-<text class="complexity-tick progression-month" x="60" y="234" text-anchor="end" transform="rotate(-40 60 234)">Jul</text>
-<path class="complexity-axis" d="M82.91 216v5"/>
-<text class="complexity-tick progression-month" x="82.91" y="234" text-anchor="end" transform="rotate(-40 82.91 234)">Aug</text>
-<path class="complexity-axis" d="M105.81 216v5"/>
-<text class="complexity-tick progression-month" x="105.81" y="234" text-anchor="end" transform="rotate(-40 105.81 234)">Sep</text>
-<path class="complexity-axis" d="M127.98 216v5"/>
-<text class="complexity-tick progression-month" x="127.98" y="234" text-anchor="end" transform="rotate(-40 127.98 234)">Oct</text>
-<path class="complexity-axis" d="M150.88 216v5"/>
-<text class="complexity-tick progression-month" x="150.88" y="234" text-anchor="end" transform="rotate(-40 150.88 234)">Nov</text>
-<path class="complexity-axis" d="M173.05 216v5"/>
-<text class="complexity-tick progression-month" x="173.05" y="234" text-anchor="end" transform="rotate(-40 173.05 234)">Dec</text>
-<path class="complexity-axis" d="M195.96 216v5"/>
-<text class="complexity-tick progression-month" x="195.96" y="234" text-anchor="end" transform="rotate(-40 195.96 234)">Jan</text>
-<path class="complexity-axis" d="M218.86 216v5"/>
-<text class="complexity-tick progression-month" x="218.86" y="234" text-anchor="end" transform="rotate(-40 218.86 234)">Feb</text>
-<path class="complexity-axis" d="M239.55 216v5"/>
-<text class="complexity-tick progression-month" x="239.55" y="234" text-anchor="end" transform="rotate(-40 239.55 234)">Mar</text>
-<path class="complexity-axis" d="M262.46 216v5"/>
-<text class="complexity-tick progression-month" x="262.46" y="234" text-anchor="end" transform="rotate(-40 262.46 234)">Apr</text>
-<path class="complexity-axis" d="M284.62 216v5"/>
-<text class="complexity-tick progression-month" x="284.62" y="234" text-anchor="end" transform="rotate(-40 284.62 234)">May</text>
-<path class="complexity-axis" d="M307.53 216v5"/>
-<text class="complexity-tick progression-month" x="307.53" y="234" text-anchor="end" transform="rotate(-40 307.53 234)">Jun</text>
-<path class="complexity-axis" d="M329.69 216v5"/>
-<text class="complexity-tick progression-month" x="329.69" y="234" text-anchor="end" transform="rotate(-40 329.69 234)">Jul</text>
-<path class="complexity-axis" d="M352.6 216v5"/>
-<text class="complexity-tick progression-month" x="352.6" y="234" text-anchor="end" transform="rotate(-40 352.6 234)">Aug</text>
-<path class="complexity-axis" d="M375.51 216v5"/>
-<text class="complexity-tick progression-month" x="375.51" y="234" text-anchor="end" transform="rotate(-40 375.51 234)">Sep</text>
-<path class="complexity-axis" d="M397.67 216v5"/>
-<text class="complexity-tick progression-month" x="397.67" y="234" text-anchor="end" transform="rotate(-40 397.67 234)">Oct</text>
-<path class="complexity-axis" d="M420.58 216v5"/>
-<text class="complexity-tick progression-month" x="420.58" y="234" text-anchor="end" transform="rotate(-40 420.58 234)">Nov</text>
-<path class="complexity-axis" d="M442.74 216v5"/>
-<text class="complexity-tick progression-month" x="442.74" y="234" text-anchor="end" transform="rotate(-40 442.74 234)">Dec</text>
-<text class="progression-year-label" x="116.53" y="269" text-anchor="middle">2025</text>
-<text class="progression-year-label" x="319.35" y="269" text-anchor="middle">2026</text>
-<path class="complexity-axis" d="M60 22V216H459"/>
-<text class="complexity-axis-label" transform="translate(16 119.0) rotate(-90)" text-anchor="middle">DMPE RMSE (m)</text>
-<path class="complexity-curve progression-curve" pathLength="1" d="M75.52 79.86 C103.60 117.57 131.67 111.90 159.75 125.40 C186.84 138.43 213.94 125.82 241.03 139.42 C251.62 144.74 262.21 147.79 272.80 154.60 C323.04 186.89 373.29 186.64 423.53 191.55"/>
-<a class="progression-link" href="https://github.com/DengKaiCQ/Pi-Long" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long (π³) in a new tab">
-<g class="progression-datum is-record" data-date="2025-07-22" data-date-label="Jul 22, 2025" data-method="VGGT-Long (π³)" data-value="113.25 m" data-record="1" data-x="75.52" data-y="79.86" transform="translate(75.52 79.86)">
-<title>VGGT-Long (π³) · Jul 22, 2025 · 113.25 m · new best</title>
-<circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="3.2" y="-12.8" text-anchor="start" dominant-baseline="central">VGGT-Long (π³)</text>
-</g>
-</a>
-<a class="progression-link" href="https://github.com/ByteDance-Seed/Depth-Anything-3/blob/main/da3_streaming/README.md" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long (DA3) in a new tab">
-<g class="progression-datum is-record" data-date="2025-11-13" data-date-label="Nov 13, 2025" data-method="VGGT-Long (DA3)" data-value="80.38 m" data-record="1" data-x="159.75" data-y="125.4" transform="translate(159.75 125.4)">
-<title>VGGT-Long (DA3) · Nov 13, 2025 · 80.38 m · new best</title>
-<circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-4.8" y="16" text-anchor="end" dominant-baseline="central">VGGT-Long (DA3)</text>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2512.13680" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LASER + LC in a new tab">
-<g class="progression-datum" data-date="2025-12-15" data-date-label="Dec 15, 2025" data-method="LASER + LC" data-value="119.33 m" data-record="0" data-x="183.39" data-y="71.43" transform="translate(183.39 71.43)">
-<title>LASER + LC · Dec 15, 2025 · 119.33 m</title>
-<circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="3.2" y="-14.4" text-anchor="start" dominant-baseline="central">LASER + LC</text>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2603.03269" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LoGeR in a new tab">
-<g class="progression-datum" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR" data-value="78.14 m" data-record="0" data-x="241.03" data-y="128.51" transform="translate(241.03 128.51)">
-<title>LoGeR · Mar 3, 2026 · 78.14 m</title>
-<circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-8" y="-9.6" text-anchor="end" dominant-baseline="central">LoGeR</text>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2603.03269" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LoGeR* in a new tab">
-<g class="progression-datum is-record" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR*" data-value="70.27 m" data-record="1" data-x="241.03" data-y="139.42" transform="translate(241.03 139.42)">
-<title>LoGeR* · Mar 3, 2026 · 70.27 m · new best</title>
-<circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-6.4" y="12.8" text-anchor="end" dominant-baseline="central">LoGeR*</text>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2604.08542" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open Scal3R in a new tab">
-<g class="progression-datum" data-date="2026-04-09" data-date-label="Apr 9, 2026" data-method="Scal3R" data-value="137.25 m" data-record="0" data-x="268.37" data-y="46.59" transform="translate(268.37 46.59)">
-<title>Scal3R · Apr 9, 2026 · 137.25 m</title>
-<circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="8" y="0" text-anchor="start" dominant-baseline="central">Scal3R</text>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2604.14141" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LingBot-Map 1.0 in a new tab">
-<g class="progression-datum is-record" data-date="2026-04-15" data-date-label="Apr 15, 2026" data-method="LingBot-Map 1.0" data-value="59.31 m" data-record="1" data-x="272.8" data-y="154.6" transform="translate(272.8 154.6)">
-<title>LingBot-Map 1.0 · Apr 15, 2026 · 59.31 m · new best</title>
-<circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-3.2" y="17.6" text-anchor="end" dominant-baseline="central">LingBot-Map 1.0</text>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2610.01927" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open CLoSeR in a new tab">
-<g class="progression-datum" data-date="2026-10-01" data-date-label="Oct 1, 2026" data-method="CLoSeR" data-value="102.64 m" data-record="0" data-x="397.67" data-y="94.55" transform="translate(397.67 94.55)">
-<title>CLoSeR · Oct 1, 2026 · 102.64 m</title>
-<circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-6.4" y="-6.4" text-anchor="end" dominant-baseline="central">CLoSeR</text>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2611.07555" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open MetricTrail + LC in a new tab">
-<g class="progression-datum is-record" data-date="2026-11-05" data-date-label="Nov 5, 2026" data-method="MetricTrail + LC" data-value="32.65 m" data-record="1" data-x="423.53" data-y="191.55" transform="translate(423.53 191.55)">
-<title>MetricTrail + LC · Nov 5, 2026 · 32.65 m · new best</title>
-<circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-8" y="9.6" text-anchor="end" dominant-baseline="central">MetricTrail + LC</text>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2611.36099" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LingBot-Map 2.0 in a new tab">
-<g class="progression-datum" data-date="2026-11-26" data-date-label="Nov 26, 2026" data-method="LingBot-Map 2.0" data-value="64.66 m" data-record="0" data-x="439.05" data-y="147.18" transform="translate(439.05 147.18)">
-<title>LingBot-Map 2.0 · Nov 26, 2026 · 64.66 m</title>
-<circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-8" y="-9.6" text-anchor="end" dominant-baseline="central">LingBot-Map 2.0</text>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2611.41137" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long++ (π³) in a new tab">
-<g class="progression-datum" data-date="2026-11-30" data-date-label="Nov 30, 2026" data-method="VGGT-Long++ (π³)" data-value="50.95 m" data-record="0" data-x="442.01" data-y="166.18" transform="translate(442.01 166.18)">
-<title>VGGT-Long++ (π³) · Nov 30, 2026 · 50.95 m</title>
-<circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-8" y="-3.2" text-anchor="end" dominant-baseline="central">VGGT-Long++ (π³)</text>
-</g>
-</a><a class="progression-link" href="https://arxiv.org/abs/2507.16443" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long in a new tab">
-<g class="progression-datum progression-excluded" data-date="2025-07-22" data-date-label="Jul 22, 2025" data-method="VGGT-Long" data-record="0" data-excluded="1" data-reason="Failed" data-x="75.52" data-y="22" transform="translate(75.52 22)">
-<title>VGGT-Long · Jul 22, 2025 · Excluded: Failed</title>
-<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2601.19887" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-SLAM 2.0 in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-01-27" data-date-label="Jan 27, 2026" data-method="VGGT-SLAM 2.0" data-record="0" data-excluded="1" data-reason="Below 99% mean Coverage" data-x="215.17" data-y="22" transform="translate(215.17 22)">
-<title>VGGT-SLAM 2.0 · Jan 27, 2026 · Excluded: Below 99% mean Coverage</title>
-<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2603.02351" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open MERG3R in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-03-02" data-date-label="Mar 2, 2026" data-method="MERG3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="240.29" data-y="22" transform="translate(240.29 22)">
-<title>MERG3R · Mar 2, 2026 · Excluded: Out-of-Memory</title>
-<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2605.23889" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open HorizonStream + LC in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-05-22" data-date-label="May 22, 2026" data-method="HorizonStream + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="300.14" data-y="22" transform="translate(300.14 22)">
-<title>HorizonStream + LC · May 22, 2026 · Excluded: Failed</title>
-<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2607.09225" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open Glob3R in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-07-10" data-date-label="Jul 10, 2026" data-method="Glob3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="336.34" data-y="22" transform="translate(336.34 22)">
-<title>Glob3R · Jul 10, 2026 · Excluded: Out-of-Memory</title>
-<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2608.15260" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Align in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-08-15" data-date-label="Aug 15, 2026" data-method="VGGT-Align" data-record="0" data-excluded="1" data-reason="Missing" data-x="362.94" data-y="22" transform="translate(362.94 22)">
-<title>VGGT-Align · Aug 15, 2026 · Excluded: Missing</title>
-<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2608.27529" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open ABot-Recon + LC in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-08-27" data-date-label="Aug 27, 2026" data-method="ABot-Recon + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="371.81" data-y="22" transform="translate(371.81 22)">
-<title>ABot-Recon + LC · Aug 27, 2026 · Excluded: Failed</title>
-<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
-</g>
-</a>
-<a class="progression-link" href="https://arxiv.org/abs/2609.19518" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open AMB3R-SLAM in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-09-17" data-date-label="Sep 17, 2026" data-method="AMB3R-SLAM" data-record="0" data-excluded="1" data-reason="Below 99% mean Coverage" data-x="387.33" data-y="22" transform="translate(387.33 22)">
-<title>AMB3R-SLAM · Sep 17, 2026 · Excluded: Below 99% mean Coverage</title>
-<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
-</g>
-</a>
-</svg>
-<div class="complexity-tooltip progression-tooltip" id="progress-dmpe-rmse-tooltip" role="tooltip"></div>
-          </div>
-          <figcaption>
-            <strong>(a) DMPE RMSE (m) ↓</strong>
-            <span>Dense geometry · lower is better</span>
-          </figcaption>
-        </figure>
-        <figure class="complexity-card progression-card progression-dmpe">
-          <div class="complexity-plot">
-<svg id="progress-dmpe-delta" class="progression-chart" data-tooltip="progress-dmpe-delta-tooltip" data-metric="DMPE δ₁" viewBox="0 0 484 288" role="img" aria-label="(b) DMPE δ₁ (%) ↑ over arXiv submission date">
-<desc>Each point averages eight unflagged sequence scores (Seq-01–08). Open circles mark successive best results. Grey crosses mark excluded submissions. Hover over a point or cross, or focus the chart and use the left and right arrow keys to inspect a submission.</desc>
-<rect class="progression-hit" x="60" y="22" width="399" height="194" fill="transparent"/>
-<line class="complexity-gridline" x1="60" y1="199.3" x2="459" y2="199.3"/>
-<text class="complexity-tick" x="51" y="203.3" text-anchor="end">0</text>
-<line class="complexity-gridline" x1="60" y1="147.91" x2="459" y2="147.91"/>
-<text class="complexity-tick" x="51" y="151.91" text-anchor="end">2</text>
-<line class="complexity-gridline" x1="60" y1="96.52" x2="459" y2="96.52"/>
-<text class="complexity-tick" x="51" y="100.52" text-anchor="end">4</text>
-<line class="complexity-gridline" x1="60" y1="45.13" x2="459" y2="45.13"/>
-<text class="complexity-tick" x="51" y="49.13" text-anchor="end">6</text>
-<path class="complexity-axis" d="M60 216v5"/>
-<text class="complexity-tick progression-month" x="60" y="234" text-anchor="end" transform="rotate(-40 60 234)">Jul</text>
-<path class="complexity-axis" d="M82.91 216v5"/>
-<text class="complexity-tick progression-month" x="82.91" y="234" text-anchor="end" transform="rotate(-40 82.91 234)">Aug</text>
-<path class="complexity-axis" d="M105.81 216v5"/>
-<text class="complexity-tick progression-month" x="105.81" y="234" text-anchor="end" transform="rotate(-40 105.81 234)">Sep</text>
-<path class="complexity-axis" d="M127.98 216v5"/>
-<text class="complexity-tick progression-month" x="127.98" y="234" text-anchor="end" transform="rotate(-40 127.98 234)">Oct</text>
-<path class="complexity-axis" d="M150.88 216v5"/>
-<text class="complexity-tick progression-month" x="150.88" y="234" text-anchor="end" transform="rotate(-40 150.88 234)">Nov</text>
-<path class="complexity-axis" d="M173.05 216v5"/>
-<text class="complexity-tick progression-month" x="173.05" y="234" text-anchor="end" transform="rotate(-40 173.05 234)">Dec</text>
-<path class="complexity-axis" d="M195.96 216v5"/>
-<text class="complexity-tick progression-month" x="195.96" y="234" text-anchor="end" transform="rotate(-40 195.96 234)">Jan</text>
-<path class="complexity-axis" d="M218.86 216v5"/>
-<text class="complexity-tick progression-month" x="218.86" y="234" text-anchor="end" transform="rotate(-40 218.86 234)">Feb</text>
-<path class="complexity-axis" d="M239.55 216v5"/>
-<text class="complexity-tick progression-month" x="239.55" y="234" text-anchor="end" transform="rotate(-40 239.55 234)">Mar</text>
-<path class="complexity-axis" d="M262.46 216v5"/>
-<text class="complexity-tick progression-month" x="262.46" y="234" text-anchor="end" transform="rotate(-40 262.46 234)">Apr</text>
-<path class="complexity-axis" d="M284.62 216v5"/>
-<text class="complexity-tick progression-month" x="284.62" y="234" text-anchor="end" transform="rotate(-40 284.62 234)">May</text>
-<path class="complexity-axis" d="M307.53 216v5"/>
-<text class="complexity-tick progression-month" x="307.53" y="234" text-anchor="end" transform="rotate(-40 307.53 234)">Jun</text>
-<path class="complexity-axis" d="M329.69 216v5"/>
-<text class="complexity-tick progression-month" x="329.69" y="234" text-anchor="end" transform="rotate(-40 329.69 234)">Jul</text>
-<path class="complexity-axis" d="M352.6 216v5"/>
-<text class="complexity-tick progression-month" x="352.6" y="234" text-anchor="end" transform="rotate(-40 352.6 234)">Aug</text>
-<path class="complexity-axis" d="M375.51 216v5"/>
-<text class="complexity-tick progression-month" x="375.51" y="234" text-anchor="end" transform="rotate(-40 375.51 234)">Sep</text>
-<path class="complexity-axis" d="M397.67 216v5"/>
-<text class="complexity-tick progression-month" x="397.67" y="234" text-anchor="end" transform="rotate(-40 397.67 234)">Oct</text>
-<path class="complexity-axis" d="M420.58 216v5"/>
-<text class="complexity-tick progression-month" x="420.58" y="234" text-anchor="end" transform="rotate(-40 420.58 234)">Nov</text>
-<path class="complexity-axis" d="M442.74 216v5"/>
-<text class="complexity-tick progression-month" x="442.74" y="234" text-anchor="end" transform="rotate(-40 442.74 234)">Dec</text>
-<text class="progression-year-label" x="116.53" y="269" text-anchor="middle">2025</text>
-<text class="progression-year-label" x="319.35" y="269" text-anchor="middle">2026</text>
+<text class="complexity-tick progression-month" x="60" y="234" text-anchor="end" transform="rotate(-40 60 234)">May</text>
+<path class="complexity-axis" d="M79.82 216v5"/>
+<text class="complexity-tick progression-month" x="79.82" y="234" text-anchor="end" transform="rotate(-40 79.82 234)">Jun</text>
+<path class="complexity-axis" d="M99 216v5"/>
+<text class="complexity-tick progression-month" x="99" y="234" text-anchor="end" transform="rotate(-40 99 234)">Jul</text>
+<path class="complexity-axis" d="M118.83 216v5"/>
+<text class="complexity-tick progression-month" x="118.83" y="234" text-anchor="end" transform="rotate(-40 118.83 234)">Aug</text>
+<path class="complexity-axis" d="M138.65 216v5"/>
+<text class="complexity-tick progression-month" x="138.65" y="234" text-anchor="end" transform="rotate(-40 138.65 234)">Sep</text>
+<path class="complexity-axis" d="M157.83 216v5"/>
+<text class="complexity-tick progression-month" x="157.83" y="234" text-anchor="end" transform="rotate(-40 157.83 234)">Oct</text>
+<path class="complexity-axis" d="M177.65 216v5"/>
+<text class="complexity-tick progression-month" x="177.65" y="234" text-anchor="end" transform="rotate(-40 177.65 234)">Nov</text>
+<path class="complexity-axis" d="M196.84 216v5"/>
+<text class="complexity-tick progression-month" x="196.84" y="234" text-anchor="end" transform="rotate(-40 196.84 234)">Dec</text>
+<path class="complexity-axis" d="M216.66 216v5"/>
+<text class="complexity-tick progression-month" x="216.66" y="234" text-anchor="end" transform="rotate(-40 216.66 234)">Jan</text>
+<path class="complexity-axis" d="M236.48 216v5"/>
+<text class="complexity-tick progression-month" x="236.48" y="234" text-anchor="end" transform="rotate(-40 236.48 234)">Feb</text>
+<path class="complexity-axis" d="M254.38 216v5"/>
+<text class="complexity-tick progression-month" x="254.38" y="234" text-anchor="end" transform="rotate(-40 254.38 234)">Mar</text>
+<path class="complexity-axis" d="M274.21 216v5"/>
+<text class="complexity-tick progression-month" x="274.21" y="234" text-anchor="end" transform="rotate(-40 274.21 234)">Apr</text>
+<path class="complexity-axis" d="M293.39 216v5"/>
+<text class="complexity-tick progression-month" x="293.39" y="234" text-anchor="end" transform="rotate(-40 293.39 234)">May</text>
+<path class="complexity-axis" d="M313.21 216v5"/>
+<text class="complexity-tick progression-month" x="313.21" y="234" text-anchor="end" transform="rotate(-40 313.21 234)">Jun</text>
+<path class="complexity-axis" d="M332.39 216v5"/>
+<text class="complexity-tick progression-month" x="332.39" y="234" text-anchor="end" transform="rotate(-40 332.39 234)">Jul</text>
+<path class="complexity-axis" d="M352.22 216v5"/>
+<text class="complexity-tick progression-month" x="352.22" y="234" text-anchor="end" transform="rotate(-40 352.22 234)">Aug</text>
+<path class="complexity-axis" d="M372.04 216v5"/>
+<text class="complexity-tick progression-month" x="372.04" y="234" text-anchor="end" transform="rotate(-40 372.04 234)">Sep</text>
+<path class="complexity-axis" d="M391.22 216v5"/>
+<text class="complexity-tick progression-month" x="391.22" y="234" text-anchor="end" transform="rotate(-40 391.22 234)">Oct</text>
+<path class="complexity-axis" d="M411.04 216v5"/>
+<text class="complexity-tick progression-month" x="411.04" y="234" text-anchor="end" transform="rotate(-40 411.04 234)">Nov</text>
+<path class="complexity-axis" d="M430.23 216v5"/>
+<text class="complexity-tick progression-month" x="430.23" y="234" text-anchor="end" transform="rotate(-40 430.23 234)">Dec</text>
+<text class="progression-year-label" x="128.42" y="269" text-anchor="middle">2025</text>
+<text class="progression-year-label" x="323.44" y="269" text-anchor="middle">2026</text>
 <path class="complexity-axis" d="M60 22V216H459"/>
 <text class="complexity-axis-label" transform="translate(16 119.0) rotate(-90)" text-anchor="middle">DMPE δ₁ (%)</text>
-<path class="complexity-curve progression-curve" pathLength="1" d="M75.52 166.15 C103.60 139.56 131.67 122.12 159.75 113.79 C247.68 87.71 335.60 116.31 423.53 81.28 C429.69 78.83 435.85 60.88 442.01 44.09"/>
+<path class="complexity-curve progression-curve" pathLength="1" d="M140.57 167.6 C161.46 141.46 182.34 123.94 203.23 115.83 C273.35 88.6 343.48 118.14 413.6 82.37 C418.93 79.65 424.26 60.89 429.59 43.03"/>
 <a class="progression-link" href="https://github.com/DengKaiCQ/Pi-Long" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long (π³) in a new tab">
-<g class="progression-datum is-record" data-date="2025-07-22" data-date-label="Jul 22, 2025" data-method="VGGT-Long (π³)" data-value="1.29%" data-record="1" data-x="75.52" data-y="166.15" transform="translate(75.52 166.15)">
-<title>VGGT-Long (π³) · Jul 22, 2025 · 1.29% · new best</title>
+<g class="progression-datum is-record" data-date="2025-09-04" data-date-label="Sep 4, 2025" data-method="VGGT-Long (π³)" data-value="1.11%" data-record="1" data-x="140.57" data-y="167.6" transform="translate(140.57 167.6)">
+<title>VGGT-Long (π³) · Sep 4, 2025 · 1.11% · new best</title>
 <circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="3.2" y="8" text-anchor="start" dominant-baseline="central">VGGT-Long (π³)</text>
+<text class="progression-label" x="7" y="0" text-anchor="start" dominant-baseline="central">VGGT-Long (π³)</text>
 </g>
 </a>
 <a class="progression-link" href="https://github.com/ByteDance-Seed/Depth-Anything-3/blob/main/da3_streaming/README.md" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long (DA3) in a new tab">
-<g class="progression-datum is-record" data-date="2025-11-13" data-date-label="Nov 13, 2025" data-method="VGGT-Long (DA3)" data-value="3.33%" data-record="1" data-x="159.75" data-y="113.79" transform="translate(159.75 113.79)">
-<title>VGGT-Long (DA3) · Nov 13, 2025 · 3.33% · new best</title>
+<g class="progression-datum is-record" data-date="2025-12-11" data-date-label="Dec 11, 2025" data-method="VGGT-Long (DA3)" data-value="2.67%" data-record="1" data-x="203.23" data-y="115.83" transform="translate(203.23 115.83)">
+<title>VGGT-Long (DA3) · Dec 11, 2025 · 2.67% · new best</title>
 <circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-3.2" y="-14.4" text-anchor="end" dominant-baseline="central">VGGT-Long (DA3)</text>
+<text class="progression-label" x="7.79" y="4.5" text-anchor="start" dominant-baseline="central">VGGT-Long (DA3)</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2512.13680" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LASER + LC in a new tab">
-<g class="progression-datum" data-date="2025-12-15" data-date-label="Dec 15, 2025" data-method="LASER + LC" data-value="0.55%" data-record="0" data-x="183.39" data-y="185.09" transform="translate(183.39 185.09)">
-<title>LASER + LC · Dec 15, 2025 · 0.55%</title>
+<g class="progression-datum" data-date="2025-12-15" data-date-label="Dec 15, 2025" data-method="LASER + LC" data-value="0.44%" data-record="0" data-x="205.79" data-y="189.67" transform="translate(205.79 189.67)">
+<title>LASER + LC · Dec 15, 2025 · 0.44%</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-6.4" y="12.8" text-anchor="end" dominant-baseline="central">LASER + LC</text>
+<text class="progression-label" x="-5.2" y="-3" text-anchor="end" dominant-baseline="central">LASER + LC</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2602.13172" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LongStream in a new tab">
+<g class="progression-datum" data-date="2026-02-13" data-date-label="Feb 13, 2026" data-method="LongStream" data-value="0.12%" data-record="0" data-x="244.15" data-y="200.27" transform="translate(244.15 200.27)">
+<title>LongStream · Feb 13, 2026 · 0.12%</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="-5.2" y="3" text-anchor="end" dominant-baseline="central">LongStream</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2603.03269" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LoGeR in a new tab">
-<g class="progression-datum" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR" data-value="0.40%" data-record="0" data-x="241.03" data-y="189.05" transform="translate(241.03 189.05)">
-<title>LoGeR · Mar 3, 2026 · 0.40%</title>
+<g class="progression-datum" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR" data-value="0.33%" data-record="0" data-x="255.66" data-y="193.4" transform="translate(255.66 193.4)">
+<title>LoGeR · Mar 3, 2026 · 0.33%</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-8" y="-1.6" text-anchor="end" dominant-baseline="central">LoGeR</text>
+<text class="progression-label" x="-5.66" y="-5.66" text-anchor="end" dominant-baseline="central">LoGeR</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2603.03269" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LoGeR* in a new tab">
-<g class="progression-datum" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR*" data-value="0.67%" data-record="0" data-x="241.03" data-y="181.97" transform="translate(241.03 181.97)">
-<title>LoGeR* · Mar 3, 2026 · 0.67%</title>
+<g class="progression-datum" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR*" data-value="0.55%" data-record="0" data-x="255.66" data-y="186.1" transform="translate(255.66 186.1)">
+<title>LoGeR* · Mar 3, 2026 · 0.55%</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-6.4" y="-12.8" text-anchor="end" dominant-baseline="central">LoGeR*</text>
+<text class="progression-label" x="5.2" y="-3" text-anchor="start" dominant-baseline="central">LoGeR*</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2604.08542" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open Scal3R in a new tab">
-<g class="progression-datum" data-date="2026-04-09" data-date-label="Apr 9, 2026" data-method="Scal3R" data-value="0.23%" data-record="0" data-x="268.37" data-y="193.32" transform="translate(268.37 193.32)">
-<title>Scal3R · Apr 9, 2026 · 0.23%</title>
+<g class="progression-datum" data-date="2026-04-09" data-date-label="Apr 9, 2026" data-method="Scal3R" data-value="0.20%" data-record="0" data-x="279.32" data-y="197.62" transform="translate(279.32 197.62)">
+<title>Scal3R · Apr 9, 2026 · 0.20%</title>
 <circle class="complexity-point" r="3.0"/>
-<line class="progression-leader" x1="0" y1="-30.4" x2="0" y2="-3.2" aria-hidden="true"/>
-<text class="progression-label" x="0" y="-37.2" text-anchor="middle" dominant-baseline="central">Scal3R</text>
+<text class="progression-label" x="6" y="0" text-anchor="start" dominant-baseline="central">Scal3R</text>
 </g>
 </a>
-<a class="progression-link" href="https://arxiv.org/abs/2604.14141" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LingBot-Map 1.0 in a new tab">
-<g class="progression-datum" data-date="2026-04-15" data-date-label="Apr 15, 2026" data-method="LingBot-Map 1.0" data-value="0.88%" data-record="0" data-x="272.8" data-y="176.69" transform="translate(272.8 176.69)">
-<title>LingBot-Map 1.0 · Apr 15, 2026 · 0.88%</title>
+<a class="progression-link" href="https://arxiv.org/abs/2608.15260" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Align in a new tab">
+<g class="progression-datum" data-date="2026-08-15" data-date-label="Aug 15, 2026" data-method="VGGT-Align" data-value="0.17%" data-record="0" data-x="361.17" data-y="198.73" transform="translate(361.17 198.73)">
+<title>VGGT-Align · Aug 15, 2026 · 0.17%</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="8" y="0" text-anchor="start" dominant-baseline="central">LingBot-Map 1.0</text>
+<text class="progression-label" x="3.11" y="-11.59" text-anchor="start" dominant-baseline="central">VGGT-Align</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2609.15795" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open SURE-Map in a new tab">
+<g class="progression-datum" data-date="2026-09-14" data-date-label="Sep 14, 2026" data-method="SURE-Map" data-value="0.18%" data-record="0" data-x="380.35" data-y="198.57" transform="translate(380.35 198.57)">
+<title>SURE-Map · Sep 14, 2026 · 0.18%</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="5.2" y="3" text-anchor="start" dominant-baseline="central">SURE-Map</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2610.01927" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open CLoSeR in a new tab">
-<g class="progression-datum" data-date="2026-10-01" data-date-label="Oct 1, 2026" data-method="CLoSeR" data-value="1.48%" data-record="0" data-x="397.67" data-y="161.26" transform="translate(397.67 161.26)">
-<title>CLoSeR · Oct 1, 2026 · 1.48%</title>
+<g class="progression-datum" data-date="2026-10-01" data-date-label="Oct 1, 2026" data-method="CLoSeR" data-value="1.23%" data-record="0" data-x="391.22" data-y="163.47" transform="translate(391.22 163.47)">
+<title>CLoSeR · Oct 1, 2026 · 1.23%</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-8" y="-8" text-anchor="end" dominant-baseline="central">CLoSeR</text>
+<text class="progression-label" x="6" y="0" text-anchor="start" dominant-baseline="central">CLoSeR</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2611.07555" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open MetricTrail + LC in a new tab">
-<g class="progression-datum is-record" data-date="2026-11-05" data-date-label="Nov 5, 2026" data-method="MetricTrail + LC" data-value="4.59%" data-record="1" data-x="423.53" data-y="81.28" transform="translate(423.53 81.28)">
-<title>MetricTrail + LC · Nov 5, 2026 · 4.59% · new best</title>
+<g class="progression-datum is-record" data-date="2026-11-05" data-date-label="Nov 5, 2026" data-method="MetricTrail + LC" data-value="3.68%" data-record="1" data-x="413.6" data-y="82.37" transform="translate(413.6 82.37)">
+<title>MetricTrail + LC · Nov 5, 2026 · 3.68% · new best</title>
 <circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-8" y="-9.6" text-anchor="end" dominant-baseline="central">MetricTrail + LC</text>
+<text class="progression-label" x="-6.93" y="-4" text-anchor="end" dominant-baseline="central">MetricTrail + LC</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2611.36099" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LingBot-Map 2.0 in a new tab">
-<g class="progression-datum" data-date="2026-11-26" data-date-label="Nov 26, 2026" data-method="LingBot-Map 2.0" data-value="3.39%" data-record="0" data-x="439.05" data-y="112.28" transform="translate(439.05 112.28)">
-<title>LingBot-Map 2.0 · Nov 26, 2026 · 3.39%</title>
+<g class="progression-datum" data-date="2026-11-26" data-date-label="Nov 26, 2026" data-method="LingBot-Map 2.0" data-value="3.20%" data-record="0" data-x="427.03" data-y="98.37" transform="translate(427.03 98.37)">
+<title>LingBot-Map 2.0 · Nov 26, 2026 · 3.20%</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-8" y="4.8" text-anchor="end" dominant-baseline="central">LingBot-Map 2.0</text>
+<text class="progression-label" x="3.11" y="11.59" text-anchor="end" dominant-baseline="central">LingBot-Map 2.0</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2611.41137" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long++ (π³) in a new tab">
-<g class="progression-datum is-record" data-date="2026-11-30" data-date-label="Nov 30, 2026" data-method="VGGT-Long++ (π³)" data-value="6.04%" data-record="1" data-x="442.01" data-y="44.09" transform="translate(442.01 44.09)">
-<title>VGGT-Long++ (π³) · Nov 30, 2026 · 6.04% · new best</title>
+<g class="progression-datum is-record" data-date="2026-11-30" data-date-label="Nov 30, 2026" data-method="VGGT-Long++ (π³)" data-value="4.87%" data-record="1" data-x="429.59" data-y="43.03" transform="translate(429.59 43.03)">
+<title>VGGT-Long++ (π³) · Nov 30, 2026 · 4.87% · new best</title>
 <circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-8" y="-6.4" text-anchor="end" dominant-baseline="central">VGGT-Long++ (π³)</text>
+<text class="progression-label" x="-6.76" y="1.81" text-anchor="end" dominant-baseline="central">VGGT-Long++ (π³)</text>
 </g>
-</a><a class="progression-link" href="https://arxiv.org/abs/2507.16443" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long in a new tab">
-<g class="progression-datum progression-excluded" data-date="2025-07-22" data-date-label="Jul 22, 2025" data-method="VGGT-Long" data-record="0" data-excluded="1" data-reason="Failed" data-x="75.52" data-y="199.3" transform="translate(75.52 199.3)">
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2505.12549" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-SLAM 1.0 in a new tab">
+<g class="progression-datum progression-excluded" data-date="2025-05-18" data-date-label="May 18, 2025" data-method="VGGT-SLAM 1.0" data-record="0" data-excluded="1" data-reason="Tracking failure" data-x="70.87" data-y="216" transform="translate(70.87 216)">
+<title>VGGT-SLAM 1.0 · May 18, 2025 · Excluded: Tracking failure</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2507.16443" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long in a new tab">
+<g class="progression-datum progression-excluded" data-date="2025-07-22" data-date-label="Jul 22, 2025" data-method="VGGT-Long" data-record="0" data-excluded="1" data-reason="Failed" data-x="112.43" data-y="216" transform="translate(112.43 216)">
 <title>VGGT-Long · Jul 22, 2025 · Excluded: Failed</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2601.19887" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-SLAM 2.0 in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-01-27" data-date-label="Jan 27, 2026" data-method="VGGT-SLAM 2.0" data-record="0" data-excluded="1" data-reason="Below 99% mean Coverage" data-x="215.17" data-y="199.3" transform="translate(215.17 199.3)">
+<g class="progression-datum progression-excluded" data-date="2026-01-27" data-date-label="Jan 27, 2026" data-method="VGGT-SLAM 2.0" data-record="0" data-excluded="1" data-reason="Below 99% mean Coverage" data-x="233.28" data-y="216" transform="translate(233.28 216)">
 <title>VGGT-SLAM 2.0 · Jan 27, 2026 · Excluded: Below 99% mean Coverage</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2603.02351" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open MERG3R in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-03-02" data-date-label="Mar 2, 2026" data-method="MERG3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="240.29" data-y="199.3" transform="translate(240.29 199.3)">
+<g class="progression-datum progression-excluded" data-date="2026-03-02" data-date-label="Mar 2, 2026" data-method="MERG3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="255.02" data-y="216" transform="translate(255.02 216)">
 <title>MERG3R · Mar 2, 2026 · Excluded: Out-of-Memory</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
+<a class="progression-link" href="https://arxiv.org/abs/2604.14141" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LingBot-Map 1.0 in a new tab">
+<g class="progression-datum progression-excluded" data-date="2026-04-15" data-date-label="Apr 15, 2026" data-method="LingBot-Map 1.0" data-record="0" data-excluded="1" data-reason="Below 99% mean Coverage" data-x="283.16" data-y="216" transform="translate(283.16 216)">
+<title>LingBot-Map 1.0 · Apr 15, 2026 · Excluded: Below 99% mean Coverage</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
 <a class="progression-link" href="https://arxiv.org/abs/2605.23889" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open HorizonStream + LC in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-05-22" data-date-label="May 22, 2026" data-method="HorizonStream + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="300.14" data-y="199.3" transform="translate(300.14 199.3)">
+<g class="progression-datum progression-excluded" data-date="2026-05-22" data-date-label="May 22, 2026" data-method="HorizonStream + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="306.82" data-y="216" transform="translate(306.82 216)">
 <title>HorizonStream + LC · May 22, 2026 · Excluded: Failed</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2607.09225" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open Glob3R in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-07-10" data-date-label="Jul 10, 2026" data-method="Glob3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="336.34" data-y="199.3" transform="translate(336.34 199.3)">
+<g class="progression-datum progression-excluded" data-date="2026-07-10" data-date-label="Jul 10, 2026" data-method="Glob3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="338.15" data-y="216" transform="translate(338.15 216)">
 <title>Glob3R · Jul 10, 2026 · Excluded: Out-of-Memory</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
-<a class="progression-link" href="https://arxiv.org/abs/2608.15260" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Align in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-08-15" data-date-label="Aug 15, 2026" data-method="VGGT-Align" data-record="0" data-excluded="1" data-reason="Missing" data-x="362.94" data-y="199.3" transform="translate(362.94 199.3)">
-<title>VGGT-Align · Aug 15, 2026 · Excluded: Missing</title>
-<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
-</g>
-</a>
 <a class="progression-link" href="https://arxiv.org/abs/2608.27529" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open ABot-Recon + LC in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-08-27" data-date-label="Aug 27, 2026" data-method="ABot-Recon + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="371.81" data-y="199.3" transform="translate(371.81 199.3)">
+<g class="progression-datum progression-excluded" data-date="2026-08-27" data-date-label="Aug 27, 2026" data-method="ABot-Recon + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="368.84" data-y="216" transform="translate(368.84 216)">
 <title>ABot-Recon + LC · Aug 27, 2026 · Excluded: Failed</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2609.19518" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open AMB3R-SLAM in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-09-17" data-date-label="Sep 17, 2026" data-method="AMB3R-SLAM" data-record="0" data-excluded="1" data-reason="Below 99% mean Coverage" data-x="387.33" data-y="199.3" transform="translate(387.33 199.3)">
+<g class="progression-datum progression-excluded" data-date="2026-09-17" data-date-label="Sep 17, 2026" data-method="AMB3R-SLAM" data-record="0" data-excluded="1" data-reason="Below 99% mean Coverage" data-x="382.27" data-y="216" transform="translate(382.27 216)">
 <title>AMB3R-SLAM · Sep 17, 2026 · Excluded: Below 99% mean Coverage</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2612.10865" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LoopMap in a new tab">
+<g class="progression-datum progression-excluded" data-date="2026-12-07" data-date-label="Dec 7, 2026" data-method="LoopMap" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="434.06" data-y="216" transform="translate(434.06 216)">
+<title>LoopMap · Dec 7, 2026 · Excluded: Out-of-Memory</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
@@ -1799,189 +1645,451 @@
 <div class="complexity-tooltip progression-tooltip" id="progress-dmpe-delta-tooltip" role="tooltip"></div>
           </div>
           <figcaption>
-            <strong>(b) DMPE δ₁ (%) ↑</strong>
+            <strong>(a) DMPE δ₁ (%) ↑</strong>
             <span>Dense geometry · higher is better</span>
           </figcaption>
         </figure>
-        <figure class="complexity-card progression-card progression-pose">
+        <figure class="complexity-card progression-card progression-dmpe">
           <div class="complexity-plot">
-<svg id="progress-ate-rmse" class="progression-chart" data-tooltip="progress-ate-rmse-tooltip" data-metric="ATE RMSE" viewBox="0 0 484 288" role="img" aria-label="(c) ATE RMSE (m) ↓ over arXiv submission date">
-<desc>Each point averages eight unflagged sequence scores (Seq-01–08). Open circles mark successive best results. Grey crosses mark excluded submissions. Hover over a point or cross, or focus the chart and use the left and right arrow keys to inspect a submission.</desc>
+<svg id="progress-dmpe-rmse" class="progression-chart" data-tooltip="progress-dmpe-rmse-tooltip" data-metric="DMPE RMSE" viewBox="0 0 484 288" role="img" aria-label="(b) DMPE RMSE (m) ↓ over arXiv submission date">
+<desc>Each point averages ten unflagged sequence scores (Seq-01–10). Open circles mark successive best results. Grey crosses mark failed or excluded submissions. Hover over a point or cross, or focus the chart and use the left and right arrow keys to inspect a submission.</desc>
 <rect class="progression-hit" x="60" y="22" width="399" height="194" fill="transparent"/>
-<line class="complexity-gridline" x1="60" y1="191.75" x2="459" y2="191.75"/>
-<text class="complexity-tick" x="51" y="195.75" text-anchor="end">30</text>
-<line class="complexity-gridline" x1="60" y1="151.33" x2="459" y2="151.33"/>
-<text class="complexity-tick" x="51" y="155.33" text-anchor="end">60</text>
-<line class="complexity-gridline" x1="60" y1="110.92" x2="459" y2="110.92"/>
-<text class="complexity-tick" x="51" y="114.92" text-anchor="end">90</text>
-<line class="complexity-gridline" x1="60" y1="70.5" x2="459" y2="70.5"/>
-<text class="complexity-tick" x="51" y="74.5" text-anchor="end">120</text>
-<line class="complexity-gridline" x1="60" y1="30.08" x2="459" y2="30.08"/>
-<text class="complexity-tick" x="51" y="34.08" text-anchor="end">150</text>
+<line class="complexity-gridline" x1="60" y1="207.74" x2="459" y2="207.74"/>
+<text class="complexity-tick" x="51" y="211.74" text-anchor="end">60</text>
+<line class="complexity-gridline" x1="60" y1="182.98" x2="459" y2="182.98"/>
+<text class="complexity-tick" x="51" y="186.98" text-anchor="end">90</text>
+<line class="complexity-gridline" x1="60" y1="158.21" x2="459" y2="158.21"/>
+<text class="complexity-tick" x="51" y="162.21" text-anchor="end">120</text>
+<line class="complexity-gridline" x1="60" y1="133.45" x2="459" y2="133.45"/>
+<text class="complexity-tick" x="51" y="137.45" text-anchor="end">150</text>
+<line class="complexity-gridline" x1="60" y1="108.68" x2="459" y2="108.68"/>
+<text class="complexity-tick" x="51" y="112.68" text-anchor="end">180</text>
+<line class="complexity-gridline" x1="60" y1="83.91" x2="459" y2="83.91"/>
+<text class="complexity-tick" x="51" y="87.91" text-anchor="end">210</text>
+<line class="complexity-gridline" x1="60" y1="59.15" x2="459" y2="59.15"/>
+<text class="complexity-tick" x="51" y="63.15" text-anchor="end">240</text>
+<line class="complexity-gridline" x1="60" y1="34.38" x2="459" y2="34.38"/>
+<text class="complexity-tick" x="51" y="38.38" text-anchor="end">270</text>
 <path class="complexity-axis" d="M60 216v5"/>
-<text class="complexity-tick progression-month" x="60" y="234" text-anchor="end" transform="rotate(-40 60 234)">Jul</text>
-<path class="complexity-axis" d="M82.91 216v5"/>
-<text class="complexity-tick progression-month" x="82.91" y="234" text-anchor="end" transform="rotate(-40 82.91 234)">Aug</text>
-<path class="complexity-axis" d="M105.81 216v5"/>
-<text class="complexity-tick progression-month" x="105.81" y="234" text-anchor="end" transform="rotate(-40 105.81 234)">Sep</text>
-<path class="complexity-axis" d="M127.98 216v5"/>
-<text class="complexity-tick progression-month" x="127.98" y="234" text-anchor="end" transform="rotate(-40 127.98 234)">Oct</text>
-<path class="complexity-axis" d="M150.88 216v5"/>
-<text class="complexity-tick progression-month" x="150.88" y="234" text-anchor="end" transform="rotate(-40 150.88 234)">Nov</text>
-<path class="complexity-axis" d="M173.05 216v5"/>
-<text class="complexity-tick progression-month" x="173.05" y="234" text-anchor="end" transform="rotate(-40 173.05 234)">Dec</text>
-<path class="complexity-axis" d="M195.96 216v5"/>
-<text class="complexity-tick progression-month" x="195.96" y="234" text-anchor="end" transform="rotate(-40 195.96 234)">Jan</text>
-<path class="complexity-axis" d="M218.86 216v5"/>
-<text class="complexity-tick progression-month" x="218.86" y="234" text-anchor="end" transform="rotate(-40 218.86 234)">Feb</text>
-<path class="complexity-axis" d="M239.55 216v5"/>
-<text class="complexity-tick progression-month" x="239.55" y="234" text-anchor="end" transform="rotate(-40 239.55 234)">Mar</text>
-<path class="complexity-axis" d="M262.46 216v5"/>
-<text class="complexity-tick progression-month" x="262.46" y="234" text-anchor="end" transform="rotate(-40 262.46 234)">Apr</text>
-<path class="complexity-axis" d="M284.62 216v5"/>
-<text class="complexity-tick progression-month" x="284.62" y="234" text-anchor="end" transform="rotate(-40 284.62 234)">May</text>
-<path class="complexity-axis" d="M307.53 216v5"/>
-<text class="complexity-tick progression-month" x="307.53" y="234" text-anchor="end" transform="rotate(-40 307.53 234)">Jun</text>
-<path class="complexity-axis" d="M329.69 216v5"/>
-<text class="complexity-tick progression-month" x="329.69" y="234" text-anchor="end" transform="rotate(-40 329.69 234)">Jul</text>
-<path class="complexity-axis" d="M352.6 216v5"/>
-<text class="complexity-tick progression-month" x="352.6" y="234" text-anchor="end" transform="rotate(-40 352.6 234)">Aug</text>
-<path class="complexity-axis" d="M375.51 216v5"/>
-<text class="complexity-tick progression-month" x="375.51" y="234" text-anchor="end" transform="rotate(-40 375.51 234)">Sep</text>
-<path class="complexity-axis" d="M397.67 216v5"/>
-<text class="complexity-tick progression-month" x="397.67" y="234" text-anchor="end" transform="rotate(-40 397.67 234)">Oct</text>
-<path class="complexity-axis" d="M420.58 216v5"/>
-<text class="complexity-tick progression-month" x="420.58" y="234" text-anchor="end" transform="rotate(-40 420.58 234)">Nov</text>
-<path class="complexity-axis" d="M442.74 216v5"/>
-<text class="complexity-tick progression-month" x="442.74" y="234" text-anchor="end" transform="rotate(-40 442.74 234)">Dec</text>
-<text class="progression-year-label" x="116.53" y="269" text-anchor="middle">2025</text>
-<text class="progression-year-label" x="319.35" y="269" text-anchor="middle">2026</text>
+<text class="complexity-tick progression-month" x="60" y="234" text-anchor="end" transform="rotate(-40 60 234)">May</text>
+<path class="complexity-axis" d="M79.82 216v5"/>
+<text class="complexity-tick progression-month" x="79.82" y="234" text-anchor="end" transform="rotate(-40 79.82 234)">Jun</text>
+<path class="complexity-axis" d="M99 216v5"/>
+<text class="complexity-tick progression-month" x="99" y="234" text-anchor="end" transform="rotate(-40 99 234)">Jul</text>
+<path class="complexity-axis" d="M118.83 216v5"/>
+<text class="complexity-tick progression-month" x="118.83" y="234" text-anchor="end" transform="rotate(-40 118.83 234)">Aug</text>
+<path class="complexity-axis" d="M138.65 216v5"/>
+<text class="complexity-tick progression-month" x="138.65" y="234" text-anchor="end" transform="rotate(-40 138.65 234)">Sep</text>
+<path class="complexity-axis" d="M157.83 216v5"/>
+<text class="complexity-tick progression-month" x="157.83" y="234" text-anchor="end" transform="rotate(-40 157.83 234)">Oct</text>
+<path class="complexity-axis" d="M177.65 216v5"/>
+<text class="complexity-tick progression-month" x="177.65" y="234" text-anchor="end" transform="rotate(-40 177.65 234)">Nov</text>
+<path class="complexity-axis" d="M196.84 216v5"/>
+<text class="complexity-tick progression-month" x="196.84" y="234" text-anchor="end" transform="rotate(-40 196.84 234)">Dec</text>
+<path class="complexity-axis" d="M216.66 216v5"/>
+<text class="complexity-tick progression-month" x="216.66" y="234" text-anchor="end" transform="rotate(-40 216.66 234)">Jan</text>
+<path class="complexity-axis" d="M236.48 216v5"/>
+<text class="complexity-tick progression-month" x="236.48" y="234" text-anchor="end" transform="rotate(-40 236.48 234)">Feb</text>
+<path class="complexity-axis" d="M254.38 216v5"/>
+<text class="complexity-tick progression-month" x="254.38" y="234" text-anchor="end" transform="rotate(-40 254.38 234)">Mar</text>
+<path class="complexity-axis" d="M274.21 216v5"/>
+<text class="complexity-tick progression-month" x="274.21" y="234" text-anchor="end" transform="rotate(-40 274.21 234)">Apr</text>
+<path class="complexity-axis" d="M293.39 216v5"/>
+<text class="complexity-tick progression-month" x="293.39" y="234" text-anchor="end" transform="rotate(-40 293.39 234)">May</text>
+<path class="complexity-axis" d="M313.21 216v5"/>
+<text class="complexity-tick progression-month" x="313.21" y="234" text-anchor="end" transform="rotate(-40 313.21 234)">Jun</text>
+<path class="complexity-axis" d="M332.39 216v5"/>
+<text class="complexity-tick progression-month" x="332.39" y="234" text-anchor="end" transform="rotate(-40 332.39 234)">Jul</text>
+<path class="complexity-axis" d="M352.22 216v5"/>
+<text class="complexity-tick progression-month" x="352.22" y="234" text-anchor="end" transform="rotate(-40 352.22 234)">Aug</text>
+<path class="complexity-axis" d="M372.04 216v5"/>
+<text class="complexity-tick progression-month" x="372.04" y="234" text-anchor="end" transform="rotate(-40 372.04 234)">Sep</text>
+<path class="complexity-axis" d="M391.22 216v5"/>
+<text class="complexity-tick progression-month" x="391.22" y="234" text-anchor="end" transform="rotate(-40 391.22 234)">Oct</text>
+<path class="complexity-axis" d="M411.04 216v5"/>
+<text class="complexity-tick progression-month" x="411.04" y="234" text-anchor="end" transform="rotate(-40 411.04 234)">Nov</text>
+<path class="complexity-axis" d="M430.23 216v5"/>
+<text class="complexity-tick progression-month" x="430.23" y="234" text-anchor="end" transform="rotate(-40 430.23 234)">Dec</text>
+<text class="progression-year-label" x="128.42" y="269" text-anchor="middle">2025</text>
+<text class="progression-year-label" x="323.44" y="269" text-anchor="middle">2026</text>
 <path class="complexity-axis" d="M60 22V216H459"/>
-<text class="complexity-axis-label" transform="translate(16 119.0) rotate(-90)" text-anchor="middle">ATE RMSE (m)</text>
-<path class="complexity-curve progression-curve" pathLength="1" d="M75.52 81.29 C103.60 111.87 131.67 118.87 159.75 127.44 C186.84 135.71 213.94 129.71 241.03 138.22 C251.62 141.55 262.21 149.07 272.80 151.74 C310.98 161.36 349.15 151.66 387.33 162.56 C399.40 166.00 411.46 176.24 423.53 195.20"/>
+<text class="complexity-axis-label" transform="translate(16 119.0) rotate(-90)" text-anchor="middle">DMPE RMSE (m)</text>
+<path class="complexity-curve progression-curve" pathLength="1" d="M140.57 105.38 C161.46 113.75 182.34 122.11 203.23 130.49 C220.71 137.50 238.18 144.51 255.66 150.63 C308.31 169.06 360.95 179.38 413.6 189.69"/>
 <a class="progression-link" href="https://github.com/DengKaiCQ/Pi-Long" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long (π³) in a new tab">
-<g class="progression-datum is-record" data-date="2025-07-22" data-date-label="Jul 22, 2025" data-method="VGGT-Long (π³)" data-value="111.99 m" data-record="1" data-x="75.52" data-y="81.29" transform="translate(75.52 81.29)">
-<title>VGGT-Long (π³) · Jul 22, 2025 · 111.99 m · new best</title>
+<g class="progression-datum is-record" data-date="2025-09-04" data-date-label="Sep 4, 2025" data-method="VGGT-Long (π³)" data-value="183.99 m" data-record="1" data-x="140.57" data-y="105.38" transform="translate(140.57 105.38)">
+<title>VGGT-Long (π³) · Sep 4, 2025 · 183.99 m · new best</title>
 <circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="3.2" y="-12.8" text-anchor="start" dominant-baseline="central">VGGT-Long (π³)</text>
+<text class="progression-label" x="7.79" y="-4.5" text-anchor="start" dominant-baseline="central">VGGT-Long (π³)</text>
 </g>
 </a>
 <a class="progression-link" href="https://github.com/ByteDance-Seed/Depth-Anything-3/blob/main/da3_streaming/README.md" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long (DA3) in a new tab">
-<g class="progression-datum is-record" data-date="2025-11-13" data-date-label="Nov 13, 2025" data-method="VGGT-Long (DA3)" data-value="77.73 m" data-record="1" data-x="159.75" data-y="127.44" transform="translate(159.75 127.44)">
-<title>VGGT-Long (DA3) · Nov 13, 2025 · 77.73 m · new best</title>
+<g class="progression-datum is-record" data-date="2025-12-11" data-date-label="Dec 11, 2025" data-method="VGGT-Long (DA3)" data-value="153.58 m" data-record="1" data-x="203.23" data-y="130.49" transform="translate(203.23 130.49)">
+<title>VGGT-Long (DA3) · Dec 11, 2025 · 153.58 m · new best</title>
 <circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-4.8" y="16" text-anchor="end" dominant-baseline="central">VGGT-Long (DA3)</text>
+<text class="progression-label" x="7.79" y="-4.5" text-anchor="start" dominant-baseline="central">VGGT-Long (DA3)</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2512.13680" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LASER + LC in a new tab">
-<g class="progression-datum" data-date="2025-12-15" data-date-label="Dec 15, 2025" data-method="LASER + LC" data-value="116.71 m" data-record="0" data-x="183.39" data-y="74.93" transform="translate(183.39 74.93)">
-<title>LASER + LC · Dec 15, 2025 · 116.71 m</title>
+<g class="progression-datum" data-date="2025-12-15" data-date-label="Dec 15, 2025" data-method="LASER + LC" data-value="209.54 m" data-record="0" data-x="205.79" data-y="84.29" transform="translate(205.79 84.29)">
+<title>LASER + LC · Dec 15, 2025 · 209.54 m</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="3.2" y="-14.4" text-anchor="start" dominant-baseline="central">LASER + LC</text>
+<text class="progression-label" x="6" y="0" text-anchor="start" dominant-baseline="central">LASER + LC</text>
 </g>
 </a>
-<a class="progression-link" href="https://arxiv.org/abs/2601.19887" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-SLAM 2.0 in a new tab">
-<g class="progression-datum" data-date="2026-01-27" data-date-label="Jan 27, 2026" data-method="VGGT-SLAM 2.0" data-value="101.06 m" data-record="0" data-x="215.17" data-y="96.01" transform="translate(215.17 96.01)">
-<title>VGGT-SLAM 2.0 · Jan 27, 2026 · 101.06 m</title>
+<a class="progression-link" href="https://arxiv.org/abs/2602.13172" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LongStream in a new tab">
+<g class="progression-datum" data-date="2026-02-13" data-date-label="Feb 13, 2026" data-method="LongStream" data-value="258.75 m" data-record="0" data-x="244.15" data-y="43.67" transform="translate(244.15 43.67)">
+<title>LongStream · Feb 13, 2026 · 258.75 m</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="8" y="-8" text-anchor="start" dominant-baseline="central">VGGT-SLAM 2.0</text>
+<text class="progression-label" x="6" y="0" text-anchor="start" dominant-baseline="central">LongStream</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2603.03269" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LoGeR in a new tab">
-<g class="progression-datum" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR" data-value="77.68 m" data-record="0" data-x="241.03" data-y="127.52" transform="translate(241.03 127.52)">
-<title>LoGeR · Mar 3, 2026 · 77.68 m</title>
+<g class="progression-datum" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR" data-value="136.54 m" data-record="0" data-x="255.66" data-y="144.56" transform="translate(255.66 144.56)">
+<title>LoGeR · Mar 3, 2026 · 136.54 m</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-8" y="-8" text-anchor="end" dominant-baseline="central">LoGeR</text>
+<text class="progression-label" x="7" y="0" text-anchor="start" dominant-baseline="central">LoGeR</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2603.03269" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LoGeR* in a new tab">
-<g class="progression-datum is-record" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR*" data-value="69.73 m" data-record="1" data-x="241.03" data-y="138.22" transform="translate(241.03 138.22)">
-<title>LoGeR* · Mar 3, 2026 · 69.73 m · new best</title>
+<g class="progression-datum is-record" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR*" data-value="129.19 m" data-record="1" data-x="255.66" data-y="150.63" transform="translate(255.66 150.63)">
+<title>LoGeR* · Mar 3, 2026 · 129.19 m · new best</title>
 <circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-6.4" y="14.4" text-anchor="end" dominant-baseline="central">LoGeR*</text>
+<text class="progression-label" x="-7.07" y="7.07" text-anchor="end" dominant-baseline="central">LoGeR*</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2604.08542" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open Scal3R in a new tab">
-<g class="progression-datum" data-date="2026-04-09" data-date-label="Apr 9, 2026" data-method="Scal3R" data-value="138.79 m" data-record="0" data-x="268.37" data-y="45.18" transform="translate(268.37 45.18)">
-<title>Scal3R · Apr 9, 2026 · 138.79 m</title>
+<g class="progression-datum" data-date="2026-04-09" data-date-label="Apr 9, 2026" data-method="Scal3R" data-value="218.97 m" data-record="0" data-x="279.32" data-y="76.51" transform="translate(279.32 76.51)">
+<title>Scal3R · Apr 9, 2026 · 218.97 m</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="8" y="0" text-anchor="start" dominant-baseline="central">Scal3R</text>
+<text class="progression-label" x="6" y="0" text-anchor="start" dominant-baseline="central">Scal3R</text>
 </g>
 </a>
-<a class="progression-link" href="https://arxiv.org/abs/2604.14141" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LingBot-Map 1.0 in a new tab">
-<g class="progression-datum is-record" data-date="2026-04-15" data-date-label="Apr 15, 2026" data-method="LingBot-Map 1.0" data-value="59.69 m" data-record="1" data-x="272.8" data-y="151.74" transform="translate(272.8 151.74)">
-<title>LingBot-Map 1.0 · Apr 15, 2026 · 59.69 m · new best</title>
-<circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-6.4" y="17.6" text-anchor="end" dominant-baseline="central">LingBot-Map 1.0</text>
+<a class="progression-link" href="https://arxiv.org/abs/2608.15260" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Align in a new tab">
+<g class="progression-datum" data-date="2026-08-15" data-date-label="Aug 15, 2026" data-method="VGGT-Align" data-value="202.10 m" data-record="0" data-x="361.17" data-y="90.44" transform="translate(361.17 90.44)">
+<title>VGGT-Align · Aug 15, 2026 · 202.10 m</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="-5.2" y="3" text-anchor="end" dominant-baseline="central">VGGT-Align</text>
 </g>
 </a>
-<a class="progression-link" href="https://arxiv.org/abs/2609.19518" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open AMB3R-SLAM in a new tab">
-<g class="progression-datum is-record" data-date="2026-09-17" data-date-label="Sep 17, 2026" data-method="AMB3R-SLAM" data-value="51.66 m" data-record="1" data-x="387.33" data-y="162.56" transform="translate(387.33 162.56)">
-<title>AMB3R-SLAM · Sep 17, 2026 · 51.66 m · new best</title>
-<circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-8" y="9.6" text-anchor="end" dominant-baseline="central">AMB3R-SLAM</text>
+<a class="progression-link" href="https://arxiv.org/abs/2609.15795" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open SURE-Map in a new tab">
+<g class="progression-datum" data-date="2026-09-14" data-date-label="Sep 14, 2026" data-method="SURE-Map" data-value="198.52 m" data-record="0" data-x="380.35" data-y="93.39" transform="translate(380.35 93.39)">
+<title>SURE-Map · Sep 14, 2026 · 198.52 m</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="5.5" y="-9.53" text-anchor="start" dominant-baseline="central">SURE-Map</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2610.01927" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open CLoSeR in a new tab">
-<g class="progression-datum" data-date="2026-10-01" data-date-label="Oct 1, 2026" data-method="CLoSeR" data-value="99.42 m" data-record="0" data-x="397.67" data-y="98.23" transform="translate(397.67 98.23)">
-<title>CLoSeR · Oct 1, 2026 · 99.42 m</title>
+<g class="progression-datum" data-date="2026-10-01" data-date-label="Oct 1, 2026" data-method="CLoSeR" data-value="196.01 m" data-record="0" data-x="391.22" data-y="95.46" transform="translate(391.22 95.46)">
+<title>CLoSeR · Oct 1, 2026 · 196.01 m</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-6.4" y="-6.4" text-anchor="end" dominant-baseline="central">CLoSeR</text>
+<text class="progression-label" x="5.2" y="3" text-anchor="start" dominant-baseline="central">CLoSeR</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2611.07555" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open MetricTrail + LC in a new tab">
-<g class="progression-datum is-record" data-date="2026-11-05" data-date-label="Nov 5, 2026" data-method="MetricTrail + LC" data-value="27.44 m" data-record="1" data-x="423.53" data-y="195.2" transform="translate(423.53 195.2)">
-<title>MetricTrail + LC · Nov 5, 2026 · 27.44 m · new best</title>
+<g class="progression-datum is-record" data-date="2026-11-05" data-date-label="Nov 5, 2026" data-method="MetricTrail + LC" data-value="81.87 m" data-record="1" data-x="413.6" data-y="189.69" transform="translate(413.6 189.69)">
+<title>MetricTrail + LC · Nov 5, 2026 · 81.87 m · new best</title>
 <circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-8" y="1.6" text-anchor="end" dominant-baseline="central">MetricTrail + LC</text>
+<text class="progression-label" x="-7.07" y="7.07" text-anchor="end" dominant-baseline="central">MetricTrail + LC</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2611.36099" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LingBot-Map 2.0 in a new tab">
-<g class="progression-datum" data-date="2026-11-26" data-date-label="Nov 26, 2026" data-method="LingBot-Map 2.0" data-value="64.15 m" data-record="0" data-x="439.05" data-y="145.74" transform="translate(439.05 145.74)">
-<title>LingBot-Map 2.0 · Nov 26, 2026 · 64.15 m</title>
+<g class="progression-datum" data-date="2026-11-26" data-date-label="Nov 26, 2026" data-method="LingBot-Map 2.0" data-value="131.30 m" data-record="0" data-x="427.03" data-y="148.89" transform="translate(427.03 148.89)">
+<title>LingBot-Map 2.0 · Nov 26, 2026 · 131.30 m</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-8" y="-16" text-anchor="end" dominant-baseline="central">LingBot-Map 2.0</text>
+<text class="progression-label" x="-5.2" y="3" text-anchor="end" dominant-baseline="central">LingBot-Map 2.0</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2611.41137" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long++ (π³) in a new tab">
-<g class="progression-datum" data-date="2026-11-30" data-date-label="Nov 30, 2026" data-method="VGGT-Long++ (π³)" data-value="48.06 m" data-record="0" data-x="442.01" data-y="167.42" transform="translate(442.01 167.42)">
-<title>VGGT-Long++ (π³) · Nov 30, 2026 · 48.06 m</title>
+<g class="progression-datum" data-date="2026-11-30" data-date-label="Nov 30, 2026" data-method="VGGT-Long++ (π³)" data-value="129.86 m" data-record="0" data-x="429.59" data-y="150.07" transform="translate(429.59 150.07)">
+<title>VGGT-Long++ (π³) · Nov 30, 2026 · 129.86 m</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-8" y="-16" text-anchor="end" dominant-baseline="central">VGGT-Long++ (π³)</text>
+<text class="progression-label" x="3.36" y="-12.56" text-anchor="end" dominant-baseline="central">VGGT-Long++ (π³)</text>
 </g>
-</a><a class="progression-link" href="https://arxiv.org/abs/2507.16443" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long in a new tab">
-<g class="progression-datum progression-excluded" data-date="2025-07-22" data-date-label="Jul 22, 2025" data-method="VGGT-Long" data-record="0" data-excluded="1" data-reason="Failed" data-x="75.52" data-y="22" transform="translate(75.52 22)">
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2505.12549" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-SLAM 1.0 in a new tab">
+<g class="progression-datum progression-excluded" data-date="2025-05-18" data-date-label="May 18, 2025" data-method="VGGT-SLAM 1.0" data-record="0" data-excluded="1" data-reason="Tracking failure" data-x="70.87" data-y="22" transform="translate(70.87 22)">
+<title>VGGT-SLAM 1.0 · May 18, 2025 · Excluded: Tracking failure</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2507.16443" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long in a new tab">
+<g class="progression-datum progression-excluded" data-date="2025-07-22" data-date-label="Jul 22, 2025" data-method="VGGT-Long" data-record="0" data-excluded="1" data-reason="Failed" data-x="112.43" data-y="22" transform="translate(112.43 22)">
 <title>VGGT-Long · Jul 22, 2025 · Excluded: Failed</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
+<a class="progression-link" href="https://arxiv.org/abs/2601.19887" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-SLAM 2.0 in a new tab">
+<g class="progression-datum progression-excluded" data-date="2026-01-27" data-date-label="Jan 27, 2026" data-method="VGGT-SLAM 2.0" data-record="0" data-excluded="1" data-reason="Below 99% mean Coverage" data-x="233.28" data-y="22" transform="translate(233.28 22)">
+<title>VGGT-SLAM 2.0 · Jan 27, 2026 · Excluded: Below 99% mean Coverage</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
 <a class="progression-link" href="https://arxiv.org/abs/2603.02351" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open MERG3R in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-03-02" data-date-label="Mar 2, 2026" data-method="MERG3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="240.29" data-y="22" transform="translate(240.29 22)">
+<g class="progression-datum progression-excluded" data-date="2026-03-02" data-date-label="Mar 2, 2026" data-method="MERG3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="255.02" data-y="22" transform="translate(255.02 22)">
 <title>MERG3R · Mar 2, 2026 · Excluded: Out-of-Memory</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
+<a class="progression-link" href="https://arxiv.org/abs/2604.14141" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LingBot-Map 1.0 in a new tab">
+<g class="progression-datum progression-excluded" data-date="2026-04-15" data-date-label="Apr 15, 2026" data-method="LingBot-Map 1.0" data-record="0" data-excluded="1" data-reason="Below 99% mean Coverage" data-x="283.16" data-y="22" transform="translate(283.16 22)">
+<title>LingBot-Map 1.0 · Apr 15, 2026 · Excluded: Below 99% mean Coverage</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
 <a class="progression-link" href="https://arxiv.org/abs/2605.23889" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open HorizonStream + LC in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-05-22" data-date-label="May 22, 2026" data-method="HorizonStream + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="300.14" data-y="22" transform="translate(300.14 22)">
+<g class="progression-datum progression-excluded" data-date="2026-05-22" data-date-label="May 22, 2026" data-method="HorizonStream + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="306.82" data-y="22" transform="translate(306.82 22)">
 <title>HorizonStream + LC · May 22, 2026 · Excluded: Failed</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2607.09225" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open Glob3R in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-07-10" data-date-label="Jul 10, 2026" data-method="Glob3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="336.34" data-y="22" transform="translate(336.34 22)">
+<g class="progression-datum progression-excluded" data-date="2026-07-10" data-date-label="Jul 10, 2026" data-method="Glob3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="338.15" data-y="22" transform="translate(338.15 22)">
 <title>Glob3R · Jul 10, 2026 · Excluded: Out-of-Memory</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
+<a class="progression-link" href="https://arxiv.org/abs/2608.27529" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open ABot-Recon + LC in a new tab">
+<g class="progression-datum progression-excluded" data-date="2026-08-27" data-date-label="Aug 27, 2026" data-method="ABot-Recon + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="368.84" data-y="22" transform="translate(368.84 22)">
+<title>ABot-Recon + LC · Aug 27, 2026 · Excluded: Failed</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2609.19518" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open AMB3R-SLAM in a new tab">
+<g class="progression-datum progression-excluded" data-date="2026-09-17" data-date-label="Sep 17, 2026" data-method="AMB3R-SLAM" data-record="0" data-excluded="1" data-reason="Below 99% mean Coverage" data-x="382.27" data-y="22" transform="translate(382.27 22)">
+<title>AMB3R-SLAM · Sep 17, 2026 · Excluded: Below 99% mean Coverage</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2612.10865" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LoopMap in a new tab">
+<g class="progression-datum progression-excluded" data-date="2026-12-07" data-date-label="Dec 7, 2026" data-method="LoopMap" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="434.06" data-y="22" transform="translate(434.06 22)">
+<title>LoopMap · Dec 7, 2026 · Excluded: Out-of-Memory</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
+</svg>
+<div class="complexity-tooltip progression-tooltip" id="progress-dmpe-rmse-tooltip" role="tooltip"></div>
+          </div>
+          <figcaption>
+            <strong>(b) DMPE RMSE (m) ↓</strong>
+            <span>Dense geometry · lower is better</span>
+          </figcaption>
+        </figure>
+        <figure class="complexity-card progression-card progression-pose">
+          <div class="complexity-plot">
+<svg id="progress-ate-rmse" class="progression-chart" data-tooltip="progress-ate-rmse-tooltip" data-metric="ATE RMSE" viewBox="0 0 484 288" role="img" aria-label="(c) ATE RMSE (m) ↓ over arXiv submission date">
+<desc>Each point averages ten unflagged sequence scores (Seq-01–10). Open circles mark successive best results. Grey crosses mark failed or excluded submissions. Hover over a point or cross, or focus the chart and use the left and right arrow keys to inspect a submission.</desc>
+<rect class="progression-hit" x="60" y="22" width="399" height="194" fill="transparent"/>
+<line class="complexity-gridline" x1="60" y1="211.27" x2="459" y2="211.27"/>
+<text class="complexity-tick" x="51" y="215.27" text-anchor="end">60</text>
+<line class="complexity-gridline" x1="60" y1="182.88" x2="459" y2="182.88"/>
+<text class="complexity-tick" x="51" y="186.88" text-anchor="end">90</text>
+<line class="complexity-gridline" x1="60" y1="154.49" x2="459" y2="154.49"/>
+<text class="complexity-tick" x="51" y="158.49" text-anchor="end">120</text>
+<line class="complexity-gridline" x1="60" y1="126.1" x2="459" y2="126.1"/>
+<text class="complexity-tick" x="51" y="130.1" text-anchor="end">150</text>
+<line class="complexity-gridline" x1="60" y1="97.71" x2="459" y2="97.71"/>
+<text class="complexity-tick" x="51" y="101.71" text-anchor="end">180</text>
+<line class="complexity-gridline" x1="60" y1="69.32" x2="459" y2="69.32"/>
+<text class="complexity-tick" x="51" y="73.32" text-anchor="end">210</text>
+<line class="complexity-gridline" x1="60" y1="40.93" x2="459" y2="40.93"/>
+<text class="complexity-tick" x="51" y="44.93" text-anchor="end">240</text>
+<path class="complexity-axis" d="M60 216v5"/>
+<text class="complexity-tick progression-month" x="60" y="234" text-anchor="end" transform="rotate(-40 60 234)">May</text>
+<path class="complexity-axis" d="M79.82 216v5"/>
+<text class="complexity-tick progression-month" x="79.82" y="234" text-anchor="end" transform="rotate(-40 79.82 234)">Jun</text>
+<path class="complexity-axis" d="M99 216v5"/>
+<text class="complexity-tick progression-month" x="99" y="234" text-anchor="end" transform="rotate(-40 99 234)">Jul</text>
+<path class="complexity-axis" d="M118.83 216v5"/>
+<text class="complexity-tick progression-month" x="118.83" y="234" text-anchor="end" transform="rotate(-40 118.83 234)">Aug</text>
+<path class="complexity-axis" d="M138.65 216v5"/>
+<text class="complexity-tick progression-month" x="138.65" y="234" text-anchor="end" transform="rotate(-40 138.65 234)">Sep</text>
+<path class="complexity-axis" d="M157.83 216v5"/>
+<text class="complexity-tick progression-month" x="157.83" y="234" text-anchor="end" transform="rotate(-40 157.83 234)">Oct</text>
+<path class="complexity-axis" d="M177.65 216v5"/>
+<text class="complexity-tick progression-month" x="177.65" y="234" text-anchor="end" transform="rotate(-40 177.65 234)">Nov</text>
+<path class="complexity-axis" d="M196.84 216v5"/>
+<text class="complexity-tick progression-month" x="196.84" y="234" text-anchor="end" transform="rotate(-40 196.84 234)">Dec</text>
+<path class="complexity-axis" d="M216.66 216v5"/>
+<text class="complexity-tick progression-month" x="216.66" y="234" text-anchor="end" transform="rotate(-40 216.66 234)">Jan</text>
+<path class="complexity-axis" d="M236.48 216v5"/>
+<text class="complexity-tick progression-month" x="236.48" y="234" text-anchor="end" transform="rotate(-40 236.48 234)">Feb</text>
+<path class="complexity-axis" d="M254.38 216v5"/>
+<text class="complexity-tick progression-month" x="254.38" y="234" text-anchor="end" transform="rotate(-40 254.38 234)">Mar</text>
+<path class="complexity-axis" d="M274.21 216v5"/>
+<text class="complexity-tick progression-month" x="274.21" y="234" text-anchor="end" transform="rotate(-40 274.21 234)">Apr</text>
+<path class="complexity-axis" d="M293.39 216v5"/>
+<text class="complexity-tick progression-month" x="293.39" y="234" text-anchor="end" transform="rotate(-40 293.39 234)">May</text>
+<path class="complexity-axis" d="M313.21 216v5"/>
+<text class="complexity-tick progression-month" x="313.21" y="234" text-anchor="end" transform="rotate(-40 313.21 234)">Jun</text>
+<path class="complexity-axis" d="M332.39 216v5"/>
+<text class="complexity-tick progression-month" x="332.39" y="234" text-anchor="end" transform="rotate(-40 332.39 234)">Jul</text>
+<path class="complexity-axis" d="M352.22 216v5"/>
+<text class="complexity-tick progression-month" x="352.22" y="234" text-anchor="end" transform="rotate(-40 352.22 234)">Aug</text>
+<path class="complexity-axis" d="M372.04 216v5"/>
+<text class="complexity-tick progression-month" x="372.04" y="234" text-anchor="end" transform="rotate(-40 372.04 234)">Sep</text>
+<path class="complexity-axis" d="M391.22 216v5"/>
+<text class="complexity-tick progression-month" x="391.22" y="234" text-anchor="end" transform="rotate(-40 391.22 234)">Oct</text>
+<path class="complexity-axis" d="M411.04 216v5"/>
+<text class="complexity-tick progression-month" x="411.04" y="234" text-anchor="end" transform="rotate(-40 411.04 234)">Nov</text>
+<path class="complexity-axis" d="M430.23 216v5"/>
+<text class="complexity-tick progression-month" x="430.23" y="234" text-anchor="end" transform="rotate(-40 430.23 234)">Dec</text>
+<text class="progression-year-label" x="128.42" y="269" text-anchor="middle">2025</text>
+<text class="progression-year-label" x="323.44" y="269" text-anchor="middle">2026</text>
+<path class="complexity-axis" d="M60 22V216H459"/>
+<text class="complexity-axis-label" transform="translate(16 119.0) rotate(-90)" text-anchor="middle">ATE RMSE (m)</text>
+<path class="complexity-curve progression-curve" pathLength="1" d="M140.57 94.03 C161.46 110.38 182.34 111.72 203.23 123.6 C220.71 133.54 238.18 137.27 255.66 141.51 C297.86 151.75 340.07 140.52 382.27 154.27 C392.71 157.67 403.16 171.78 413.6 194.85"/>
+<a class="progression-link" href="https://github.com/DengKaiCQ/Pi-Long" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long (π³) in a new tab">
+<g class="progression-datum is-record" data-date="2025-09-04" data-date-label="Sep 4, 2025" data-method="VGGT-Long (π³)" data-value="183.88 m" data-record="1" data-x="140.57" data-y="94.03" transform="translate(140.57 94.03)">
+<title>VGGT-Long (π³) · Sep 4, 2025 · 183.88 m · new best</title>
+<circle class="complexity-point is-record" r="4.4"/>
+<text class="progression-label" x="0" y="-13" text-anchor="middle" dominant-baseline="central">VGGT-Long (π³)</text>
+</g>
+</a>
+<a class="progression-link" href="https://github.com/ByteDance-Seed/Depth-Anything-3/blob/main/da3_streaming/README.md" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long (DA3) in a new tab">
+<g class="progression-datum is-record" data-date="2025-12-11" data-date-label="Dec 11, 2025" data-method="VGGT-Long (DA3)" data-value="152.64 m" data-record="1" data-x="203.23" data-y="123.6" transform="translate(203.23 123.6)">
+<title>VGGT-Long (DA3) · Dec 11, 2025 · 152.64 m · new best</title>
+<circle class="complexity-point is-record" r="4.4"/>
+<text class="progression-label" x="-6.93" y="4" text-anchor="end" dominant-baseline="central">VGGT-Long (DA3)</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2512.13680" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LASER + LC in a new tab">
+<g class="progression-datum" data-date="2025-12-15" data-date-label="Dec 15, 2025" data-method="LASER + LC" data-value="207.43 m" data-record="0" data-x="205.79" data-y="71.75" transform="translate(205.79 71.75)">
+<title>LASER + LC · Dec 15, 2025 · 207.43 m</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="6" y="0" text-anchor="start" dominant-baseline="central">LASER + LC</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2601.19887" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-SLAM 2.0 in a new tab">
+<g class="progression-datum" data-date="2026-01-27" data-date-label="Jan 27, 2026" data-method="VGGT-SLAM 2.0" data-value="191.54 m" data-record="0" data-x="233.28" data-y="86.79" transform="translate(233.28 86.79)">
+<title>VGGT-SLAM 2.0 · Jan 27, 2026 · 191.54 m</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="6" y="0" text-anchor="start" dominant-baseline="central">VGGT-SLAM 2.0</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2602.13172" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LongStream in a new tab">
+<g class="progression-datum" data-date="2026-02-13" data-date-label="Feb 13, 2026" data-method="LongStream" data-value="233.67 m" data-record="0" data-x="244.15" data-y="46.91" transform="translate(244.15 46.91)">
+<title>LongStream · Feb 13, 2026 · 233.67 m</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="5.8" y="-1.55" text-anchor="start" dominant-baseline="central">LongStream</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2603.03269" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LoGeR in a new tab">
+<g class="progression-datum" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR" data-value="140.69 m" data-record="0" data-x="255.66" data-y="134.91" transform="translate(255.66 134.91)">
+<title>LoGeR · Mar 3, 2026 · 140.69 m</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="-7" y="12.12" text-anchor="end" dominant-baseline="central">LoGeR</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2603.03269" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LoGeR* in a new tab">
+<g class="progression-datum is-record" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR*" data-value="133.71 m" data-record="1" data-x="255.66" data-y="141.51" transform="translate(255.66 141.51)">
+<title>LoGeR* · Mar 3, 2026 · 133.71 m · new best</title>
+<circle class="complexity-point is-record" r="4.4"/>
+<text class="progression-label" x="0" y="13" text-anchor="start" dominant-baseline="central">LoGeR*</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2604.08542" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open Scal3R in a new tab">
+<g class="progression-datum" data-date="2026-04-09" data-date-label="Apr 9, 2026" data-method="Scal3R" data-value="220.87 m" data-record="0" data-x="279.32" data-y="59.03" transform="translate(279.32 59.03)">
+<title>Scal3R · Apr 9, 2026 · 220.87 m</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="6" y="0" text-anchor="start" dominant-baseline="central">Scal3R</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2604.14141" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LingBot-Map 1.0 in a new tab">
+<g class="progression-datum" data-date="2026-04-15" data-date-label="Apr 15, 2026" data-method="LingBot-Map 1.0" data-value="140.99 m" data-record="0" data-x="283.16" data-y="134.62" transform="translate(283.16 134.62)">
+<title>LingBot-Map 1.0 · Apr 15, 2026 · 140.99 m</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="3.11" y="-11.59" text-anchor="middle" dominant-baseline="central">LingBot-Map 1.0</text>
+</g>
+</a>
 <a class="progression-link" href="https://arxiv.org/abs/2608.15260" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Align in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-08-15" data-date-label="Aug 15, 2026" data-method="VGGT-Align" data-record="0" data-excluded="1" data-reason="Missing" data-x="362.94" data-y="22" transform="translate(362.94 22)">
-<title>VGGT-Align · Aug 15, 2026 · Excluded: Missing</title>
+<g class="progression-datum" data-date="2026-08-15" data-date-label="Aug 15, 2026" data-method="VGGT-Align" data-value="199.99 m" data-record="0" data-x="361.17" data-y="78.79" transform="translate(361.17 78.79)">
+<title>VGGT-Align · Aug 15, 2026 · 199.99 m</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="-5.66" y="-5.66" text-anchor="end" dominant-baseline="central">VGGT-Align</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2609.15795" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open SURE-Map in a new tab">
+<g class="progression-datum" data-date="2026-09-14" data-date-label="Sep 14, 2026" data-method="SURE-Map" data-value="196.61 m" data-record="0" data-x="380.35" data-y="81.99" transform="translate(380.35 81.99)">
+<title>SURE-Map · Sep 14, 2026 · 196.61 m</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="5.5" y="-9.53" text-anchor="start" dominant-baseline="central">SURE-Map</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2609.19518" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open AMB3R-SLAM in a new tab">
+<g class="progression-datum is-record" data-date="2026-09-17" data-date-label="Sep 17, 2026" data-method="AMB3R-SLAM" data-value="120.23 m" data-record="1" data-x="382.27" data-y="154.27" transform="translate(382.27 154.27)">
+<title>AMB3R-SLAM · Sep 17, 2026 · 120.23 m · new best</title>
+<circle class="complexity-point is-record" r="4.4"/>
+<text class="progression-label" x="-7.07" y="7.07" text-anchor="end" dominant-baseline="central">AMB3R-SLAM</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2610.01927" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open CLoSeR in a new tab">
+<g class="progression-datum" data-date="2026-10-01" data-date-label="Oct 1, 2026" data-method="CLoSeR" data-value="194.29 m" data-record="0" data-x="391.22" data-y="84.18" transform="translate(391.22 84.18)">
+<title>CLoSeR · Oct 1, 2026 · 194.29 m</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="5.2" y="3" text-anchor="start" dominant-baseline="central">CLoSeR</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2611.07555" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open MetricTrail + LC in a new tab">
+<g class="progression-datum is-record" data-date="2026-11-05" data-date-label="Nov 5, 2026" data-method="MetricTrail + LC" data-value="77.35 m" data-record="1" data-x="413.6" data-y="194.85" transform="translate(413.6 194.85)">
+<title>MetricTrail + LC · Nov 5, 2026 · 77.35 m · new best</title>
+<circle class="complexity-point is-record" r="4.4"/>
+<text class="progression-label" x="-6.76" y="1.81" text-anchor="end" dominant-baseline="central">MetricTrail + LC</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2611.36099" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LingBot-Map 2.0 in a new tab">
+<g class="progression-datum" data-date="2026-11-26" data-date-label="Nov 26, 2026" data-method="LingBot-Map 2.0" data-value="129.53 m" data-record="0" data-x="427.03" data-y="145.47" transform="translate(427.03 145.47)">
+<title>LingBot-Map 2.0 · Nov 26, 2026 · 129.53 m</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="-5.66" y="-5.66" text-anchor="end" dominant-baseline="central">LingBot-Map 2.0</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2611.41137" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long++ (π³) in a new tab">
+<g class="progression-datum" data-date="2026-11-30" data-date-label="Nov 30, 2026" data-method="VGGT-Long++ (π³)" data-value="128.73 m" data-record="0" data-x="429.59" data-y="146.23" transform="translate(429.59 146.23)">
+<title>VGGT-Long++ (π³) · Nov 30, 2026 · 128.73 m</title>
+<circle class="complexity-point" r="3.0"/>
+<line class="progression-leader" x1="0.0" y1="-4.7" x2="0.0" y2="-13.7" aria-hidden="true"/>
+<text class="progression-label" x="5.69" y="-21.25" text-anchor="end" dominant-baseline="central">VGGT-Long++ (π³)</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2505.12549" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-SLAM 1.0 in a new tab">
+<g class="progression-datum progression-excluded" data-date="2025-05-18" data-date-label="May 18, 2025" data-method="VGGT-SLAM 1.0" data-record="0" data-excluded="1" data-reason="Tracking failure" data-x="70.87" data-y="22" transform="translate(70.87 22)">
+<title>VGGT-SLAM 1.0 · May 18, 2025 · Excluded: Tracking failure</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2507.16443" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long in a new tab">
+<g class="progression-datum progression-excluded" data-date="2025-07-22" data-date-label="Jul 22, 2025" data-method="VGGT-Long" data-record="0" data-excluded="1" data-reason="Failed" data-x="112.43" data-y="22" transform="translate(112.43 22)">
+<title>VGGT-Long · Jul 22, 2025 · Excluded: Failed</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2603.02351" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open MERG3R in a new tab">
+<g class="progression-datum progression-excluded" data-date="2026-03-02" data-date-label="Mar 2, 2026" data-method="MERG3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="255.02" data-y="22" transform="translate(255.02 22)">
+<title>MERG3R · Mar 2, 2026 · Excluded: Out-of-Memory</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2605.23889" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open HorizonStream + LC in a new tab">
+<g class="progression-datum progression-excluded" data-date="2026-05-22" data-date-label="May 22, 2026" data-method="HorizonStream + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="306.82" data-y="22" transform="translate(306.82 22)">
+<title>HorizonStream + LC · May 22, 2026 · Excluded: Failed</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2607.09225" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open Glob3R in a new tab">
+<g class="progression-datum progression-excluded" data-date="2026-07-10" data-date-label="Jul 10, 2026" data-method="Glob3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="338.15" data-y="22" transform="translate(338.15 22)">
+<title>Glob3R · Jul 10, 2026 · Excluded: Out-of-Memory</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2608.27529" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open ABot-Recon + LC in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-08-27" data-date-label="Aug 27, 2026" data-method="ABot-Recon + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="371.81" data-y="22" transform="translate(371.81 22)">
+<g class="progression-datum progression-excluded" data-date="2026-08-27" data-date-label="Aug 27, 2026" data-method="ABot-Recon + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="368.84" data-y="22" transform="translate(368.84 22)">
 <title>ABot-Recon + LC · Aug 27, 2026 · Excluded: Failed</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2612.10865" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LoopMap in a new tab">
+<g class="progression-datum progression-excluded" data-date="2026-12-07" data-date-label="Dec 7, 2026" data-method="LoopMap" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="434.06" data-y="22" transform="translate(434.06 22)">
+<title>LoopMap · Dec 7, 2026 · Excluded: Out-of-Memory</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
@@ -1995,183 +2103,221 @@
         </figure>
         <figure class="complexity-card progression-card progression-pose">
           <div class="complexity-plot">
-<svg id="progress-are-rmse" class="progression-chart" data-tooltip="progress-are-rmse-tooltip" data-metric="ARE RMSE" viewBox="0 0 484 288" role="img" aria-label="(d) ARE RMSE (°) ↓ over arXiv submission date">
-<desc>Each point averages eight unflagged sequence scores (Seq-01–08). Open circles mark successive best results. Grey crosses mark excluded submissions. Hover over a point or cross, or focus the chart and use the left and right arrow keys to inspect a submission.</desc>
+<svg id="progress-are-rmse" class="progression-chart" data-tooltip="progress-are-rmse-tooltip" data-metric="ARE RMSE" viewBox="0 0 484 288" role="img" aria-label="(d) ARE RMSE (°) ↓ over arXiv submission date, with a broken y-axis between 80° and 120°">
+<desc>Each point averages ten unflagged sequence scores (Seq-01–10). Open circles mark successive best results. Grey crosses mark failed or excluded submissions. Hover over a point or cross, or focus the chart and use the left and right arrow keys to inspect a submission. The y-axis is broken between 80° and 120°.</desc>
 <rect class="progression-hit" x="60" y="22" width="399" height="194" fill="transparent"/>
-<line class="complexity-gridline" x1="60" y1="198.56" x2="459" y2="198.56"/>
-<text class="complexity-tick" x="51" y="202.56" text-anchor="end">0</text>
-<line class="complexity-gridline" x1="60" y1="154.97" x2="459" y2="154.97"/>
-<text class="complexity-tick" x="51" y="158.97" text-anchor="end">20</text>
-<line class="complexity-gridline" x1="60" y1="111.37" x2="459" y2="111.37"/>
-<text class="complexity-tick" x="51" y="115.37" text-anchor="end">40</text>
-<line class="complexity-gridline" x1="60" y1="67.78" x2="459" y2="67.78"/>
-<text class="complexity-tick" x="51" y="71.78" text-anchor="end">60</text>
-<line class="complexity-gridline" x1="60" y1="24.18" x2="459" y2="24.18"/>
-<text class="complexity-tick" x="51" y="28.18" text-anchor="end">80</text>
+<line class="complexity-gridline" x1="60" y1="216" x2="459" y2="216"/>
+<text class="complexity-tick" x="51" y="220" text-anchor="end">0</text>
+<line class="complexity-gridline" x1="60" y1="182.67" x2="459" y2="182.67"/>
+<text class="complexity-tick" x="51" y="186.67" text-anchor="end">20</text>
+<line class="complexity-gridline" x1="60" y1="149.33" x2="459" y2="149.33"/>
+<text class="complexity-tick" x="51" y="153.33" text-anchor="end">40</text>
+<line class="complexity-gridline" x1="60" y1="116" x2="459" y2="116"/>
+<text class="complexity-tick" x="51" y="120" text-anchor="end">60</text>
+<line class="complexity-gridline" x1="60" y1="82.67" x2="459" y2="82.67"/>
+<text class="complexity-tick" x="51" y="86.67" text-anchor="end">80</text>
+<line class="complexity-gridline" x1="60" y1="58.67" x2="459" y2="58.67"/>
+<text class="complexity-tick" x="51" y="62.67" text-anchor="end">120</text>
+<line class="complexity-gridline" x1="60" y1="25.33" x2="459" y2="25.33"/>
+<text class="complexity-tick" x="51" y="29.33" text-anchor="end">140</text>
 <path class="complexity-axis" d="M60 216v5"/>
-<text class="complexity-tick progression-month" x="60" y="234" text-anchor="end" transform="rotate(-40 60 234)">Jul</text>
-<path class="complexity-axis" d="M82.91 216v5"/>
-<text class="complexity-tick progression-month" x="82.91" y="234" text-anchor="end" transform="rotate(-40 82.91 234)">Aug</text>
-<path class="complexity-axis" d="M105.81 216v5"/>
-<text class="complexity-tick progression-month" x="105.81" y="234" text-anchor="end" transform="rotate(-40 105.81 234)">Sep</text>
-<path class="complexity-axis" d="M127.98 216v5"/>
-<text class="complexity-tick progression-month" x="127.98" y="234" text-anchor="end" transform="rotate(-40 127.98 234)">Oct</text>
-<path class="complexity-axis" d="M150.88 216v5"/>
-<text class="complexity-tick progression-month" x="150.88" y="234" text-anchor="end" transform="rotate(-40 150.88 234)">Nov</text>
-<path class="complexity-axis" d="M173.05 216v5"/>
-<text class="complexity-tick progression-month" x="173.05" y="234" text-anchor="end" transform="rotate(-40 173.05 234)">Dec</text>
-<path class="complexity-axis" d="M195.96 216v5"/>
-<text class="complexity-tick progression-month" x="195.96" y="234" text-anchor="end" transform="rotate(-40 195.96 234)">Jan</text>
-<path class="complexity-axis" d="M218.86 216v5"/>
-<text class="complexity-tick progression-month" x="218.86" y="234" text-anchor="end" transform="rotate(-40 218.86 234)">Feb</text>
-<path class="complexity-axis" d="M239.55 216v5"/>
-<text class="complexity-tick progression-month" x="239.55" y="234" text-anchor="end" transform="rotate(-40 239.55 234)">Mar</text>
-<path class="complexity-axis" d="M262.46 216v5"/>
-<text class="complexity-tick progression-month" x="262.46" y="234" text-anchor="end" transform="rotate(-40 262.46 234)">Apr</text>
-<path class="complexity-axis" d="M284.62 216v5"/>
-<text class="complexity-tick progression-month" x="284.62" y="234" text-anchor="end" transform="rotate(-40 284.62 234)">May</text>
-<path class="complexity-axis" d="M307.53 216v5"/>
-<text class="complexity-tick progression-month" x="307.53" y="234" text-anchor="end" transform="rotate(-40 307.53 234)">Jun</text>
-<path class="complexity-axis" d="M329.69 216v5"/>
-<text class="complexity-tick progression-month" x="329.69" y="234" text-anchor="end" transform="rotate(-40 329.69 234)">Jul</text>
-<path class="complexity-axis" d="M352.6 216v5"/>
-<text class="complexity-tick progression-month" x="352.6" y="234" text-anchor="end" transform="rotate(-40 352.6 234)">Aug</text>
-<path class="complexity-axis" d="M375.51 216v5"/>
-<text class="complexity-tick progression-month" x="375.51" y="234" text-anchor="end" transform="rotate(-40 375.51 234)">Sep</text>
-<path class="complexity-axis" d="M397.67 216v5"/>
-<text class="complexity-tick progression-month" x="397.67" y="234" text-anchor="end" transform="rotate(-40 397.67 234)">Oct</text>
-<path class="complexity-axis" d="M420.58 216v5"/>
-<text class="complexity-tick progression-month" x="420.58" y="234" text-anchor="end" transform="rotate(-40 420.58 234)">Nov</text>
-<path class="complexity-axis" d="M442.74 216v5"/>
-<text class="complexity-tick progression-month" x="442.74" y="234" text-anchor="end" transform="rotate(-40 442.74 234)">Dec</text>
-<text class="progression-year-label" x="116.53" y="269" text-anchor="middle">2025</text>
-<text class="progression-year-label" x="319.35" y="269" text-anchor="middle">2026</text>
-<path class="complexity-axis" d="M60 22V216H459"/>
+<text class="complexity-tick progression-month" x="60" y="234" text-anchor="end" transform="rotate(-40 60 234)">May</text>
+<path class="complexity-axis" d="M79.82 216v5"/>
+<text class="complexity-tick progression-month" x="79.82" y="234" text-anchor="end" transform="rotate(-40 79.82 234)">Jun</text>
+<path class="complexity-axis" d="M99 216v5"/>
+<text class="complexity-tick progression-month" x="99" y="234" text-anchor="end" transform="rotate(-40 99 234)">Jul</text>
+<path class="complexity-axis" d="M118.83 216v5"/>
+<text class="complexity-tick progression-month" x="118.83" y="234" text-anchor="end" transform="rotate(-40 118.83 234)">Aug</text>
+<path class="complexity-axis" d="M138.65 216v5"/>
+<text class="complexity-tick progression-month" x="138.65" y="234" text-anchor="end" transform="rotate(-40 138.65 234)">Sep</text>
+<path class="complexity-axis" d="M157.83 216v5"/>
+<text class="complexity-tick progression-month" x="157.83" y="234" text-anchor="end" transform="rotate(-40 157.83 234)">Oct</text>
+<path class="complexity-axis" d="M177.65 216v5"/>
+<text class="complexity-tick progression-month" x="177.65" y="234" text-anchor="end" transform="rotate(-40 177.65 234)">Nov</text>
+<path class="complexity-axis" d="M196.84 216v5"/>
+<text class="complexity-tick progression-month" x="196.84" y="234" text-anchor="end" transform="rotate(-40 196.84 234)">Dec</text>
+<path class="complexity-axis" d="M216.66 216v5"/>
+<text class="complexity-tick progression-month" x="216.66" y="234" text-anchor="end" transform="rotate(-40 216.66 234)">Jan</text>
+<path class="complexity-axis" d="M236.48 216v5"/>
+<text class="complexity-tick progression-month" x="236.48" y="234" text-anchor="end" transform="rotate(-40 236.48 234)">Feb</text>
+<path class="complexity-axis" d="M254.38 216v5"/>
+<text class="complexity-tick progression-month" x="254.38" y="234" text-anchor="end" transform="rotate(-40 254.38 234)">Mar</text>
+<path class="complexity-axis" d="M274.21 216v5"/>
+<text class="complexity-tick progression-month" x="274.21" y="234" text-anchor="end" transform="rotate(-40 274.21 234)">Apr</text>
+<path class="complexity-axis" d="M293.39 216v5"/>
+<text class="complexity-tick progression-month" x="293.39" y="234" text-anchor="end" transform="rotate(-40 293.39 234)">May</text>
+<path class="complexity-axis" d="M313.21 216v5"/>
+<text class="complexity-tick progression-month" x="313.21" y="234" text-anchor="end" transform="rotate(-40 313.21 234)">Jun</text>
+<path class="complexity-axis" d="M332.39 216v5"/>
+<text class="complexity-tick progression-month" x="332.39" y="234" text-anchor="end" transform="rotate(-40 332.39 234)">Jul</text>
+<path class="complexity-axis" d="M352.22 216v5"/>
+<text class="complexity-tick progression-month" x="352.22" y="234" text-anchor="end" transform="rotate(-40 352.22 234)">Aug</text>
+<path class="complexity-axis" d="M372.04 216v5"/>
+<text class="complexity-tick progression-month" x="372.04" y="234" text-anchor="end" transform="rotate(-40 372.04 234)">Sep</text>
+<path class="complexity-axis" d="M391.22 216v5"/>
+<text class="complexity-tick progression-month" x="391.22" y="234" text-anchor="end" transform="rotate(-40 391.22 234)">Oct</text>
+<path class="complexity-axis" d="M411.04 216v5"/>
+<text class="complexity-tick progression-month" x="411.04" y="234" text-anchor="end" transform="rotate(-40 411.04 234)">Nov</text>
+<path class="complexity-axis" d="M430.23 216v5"/>
+<text class="complexity-tick progression-month" x="430.23" y="234" text-anchor="end" transform="rotate(-40 430.23 234)">Dec</text>
+<text class="progression-year-label" x="128.42" y="269" text-anchor="middle">2025</text>
+<text class="progression-year-label" x="323.44" y="269" text-anchor="middle">2026</text>
+<path class="complexity-axis" d="M60 22V58.67M60 82.67V216H459"/>
+<path class="complexity-axis complexity-break" d="M54 78L66 66M54 70L66 58" stroke-linecap="round"/>
+<title>Y-axis break: the interval from 80° to 120° is omitted</title>
 <text class="complexity-axis-label" transform="translate(16 119.0) rotate(-90)" text-anchor="middle">ARE RMSE (°)</text>
-<path class="complexity-curve progression-curve" pathLength="1" d="M75.52 137.03 C103.60 142.91 131.67 138.45 159.75 144.44 C197.43 152.47 235.12 143.58 272.80 154.58 C323.04 169.25 373.29 153.01 423.53 184.68"/>
+<path class="complexity-curve progression-curve" pathLength="1" d="M140.57 170 C161.46 172.32 182.34 172.22 203.23 174.8 C229.87 178.09 256.52 179.92 283.16 181.67 C316.20 183.85 349.23 181.42 382.27 184.45 C392.71 185.41 403.16 188.11 413.6 194.1"/>
 <a class="progression-link" href="https://github.com/DengKaiCQ/Pi-Long" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long (π³) in a new tab">
-<g class="progression-datum is-record" data-date="2025-07-22" data-date-label="Jul 22, 2025" data-method="VGGT-Long (π³)" data-value="28.23°" data-record="1" data-x="75.52" data-y="137.03" transform="translate(75.52 137.03)">
-<title>VGGT-Long (π³) · Jul 22, 2025 · 28.23° · new best</title>
+<g class="progression-datum is-record" data-date="2025-09-04" data-date-label="Sep 4, 2025" data-method="VGGT-Long (π³)" data-value="27.60°" data-record="1" data-x="140.57" data-y="170" transform="translate(140.57 170)">
+<title>VGGT-Long (π³) · Sep 4, 2025 · 27.60° · new best</title>
 <circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="3.2" y="-24" text-anchor="start" dominant-baseline="central">VGGT-Long (π³)</text>
+<text class="progression-label" x="4.4" y="16.42" text-anchor="end" dominant-baseline="central">VGGT-Long (π³)</text>
 </g>
 </a>
 <a class="progression-link" href="https://github.com/ByteDance-Seed/Depth-Anything-3/blob/main/da3_streaming/README.md" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long (DA3) in a new tab">
-<g class="progression-datum is-record" data-date="2025-11-13" data-date-label="Nov 13, 2025" data-method="VGGT-Long (DA3)" data-value="24.83°" data-record="1" data-x="159.75" data-y="144.44" transform="translate(159.75 144.44)">
-<title>VGGT-Long (DA3) · Nov 13, 2025 · 24.83° · new best</title>
+<g class="progression-datum is-record" data-date="2025-12-11" data-date-label="Dec 11, 2025" data-method="VGGT-Long (DA3)" data-value="24.72°" data-record="1" data-x="203.23" data-y="174.8" transform="translate(203.23 174.8)">
+<title>VGGT-Long (DA3) · Dec 11, 2025 · 24.72° · new best</title>
 <circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-4.8" y="14.4" text-anchor="end" dominant-baseline="central">VGGT-Long (DA3)</text>
+<text class="progression-label" x="-4.4" y="-16.42" text-anchor="middle" dominant-baseline="central">VGGT-Long (DA3)</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2512.13680" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LASER + LC in a new tab">
-<g class="progression-datum" data-date="2025-12-15" data-date-label="Dec 15, 2025" data-method="LASER + LC" data-value="31.73°" data-record="0" data-x="183.39" data-y="129.39" transform="translate(183.39 129.39)">
-<title>LASER + LC · Dec 15, 2025 · 31.73°</title>
+<g class="progression-datum" data-date="2025-12-15" data-date-label="Dec 15, 2025" data-method="LASER + LC" data-value="45.14°" data-record="0" data-x="205.79" data-y="140.77" transform="translate(205.79 140.77)">
+<title>LASER + LC · Dec 15, 2025 · 45.14°</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-6.4" y="-6.4" text-anchor="end" dominant-baseline="central">LASER + LC</text>
+<text class="progression-label" x="-8.69" y="-2.33" text-anchor="end" dominant-baseline="central">LASER + LC</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2601.19887" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-SLAM 2.0 in a new tab">
-<g class="progression-datum" data-date="2026-01-27" data-date-label="Jan 27, 2026" data-method="VGGT-SLAM 2.0" data-value="50.94°" data-record="0" data-x="215.17" data-y="87.52" transform="translate(215.17 87.52)">
-<title>VGGT-SLAM 2.0 · Jan 27, 2026 · 50.94°</title>
+<g class="progression-datum" data-date="2026-01-27" data-date-label="Jan 27, 2026" data-method="VGGT-SLAM 2.0" data-value="60.25°" data-record="0" data-x="233.28" data-y="115.58" transform="translate(233.28 115.58)">
+<title>VGGT-SLAM 2.0 · Jan 27, 2026 · 60.25°</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="8" y="-8" text-anchor="start" dominant-baseline="central">VGGT-SLAM 2.0</text>
+<text class="progression-label" x="-8.69" y="2.33" text-anchor="end" dominant-baseline="central">VGGT-SLAM 2.0</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2602.13172" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LongStream in a new tab">
+<g class="progression-datum" data-date="2026-02-13" data-date-label="Feb 13, 2026" data-method="LongStream" data-value="128.72°" data-record="0" data-x="244.15" data-y="44.13" transform="translate(244.15 44.13)">
+<title>LongStream · Feb 13, 2026 · 128.72°</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="9" y="0" text-anchor="start" dominant-baseline="central">LongStream</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2603.03269" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LoGeR in a new tab">
-<g class="progression-datum" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR" data-value="38.01°" data-record="0" data-x="241.03" data-y="115.7" transform="translate(241.03 115.7)">
-<title>LoGeR · Mar 3, 2026 · 38.01°</title>
+<g class="progression-datum" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR" data-value="37.49°" data-record="0" data-x="255.66" data-y="153.52" transform="translate(255.66 153.52)">
+<title>LoGeR · Mar 3, 2026 · 37.49°</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="8" y="-6.4" text-anchor="start" dominant-baseline="central">LoGeR</text>
+<text class="progression-label" x="9.19" y="-9.19" text-anchor="start" dominant-baseline="central">LoGeR</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2603.03269" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LoGeR* in a new tab">
-<g class="progression-datum" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR*" data-value="29.45°" data-record="0" data-x="241.03" data-y="134.36" transform="translate(241.03 134.36)">
-<title>LoGeR* · Mar 3, 2026 · 29.45°</title>
+<g class="progression-datum" data-date="2026-03-03" data-date-label="Mar 3, 2026" data-method="LoGeR*" data-value="30.25°" data-record="0" data-x="255.66" data-y="165.58" transform="translate(255.66 165.58)">
+<title>LoGeR* · Mar 3, 2026 · 30.25°</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="6.4" y="0" text-anchor="start" dominant-baseline="central">LoGeR*</text>
+<text class="progression-label" x="8.69" y="-2.33" text-anchor="start" dominant-baseline="central">LoGeR*</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2604.08542" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open Scal3R in a new tab">
-<g class="progression-datum" data-date="2026-04-09" data-date-label="Apr 9, 2026" data-method="Scal3R" data-value="70.96°" data-record="0" data-x="268.37" data-y="43.88" transform="translate(268.37 43.88)">
-<title>Scal3R · Apr 9, 2026 · 70.96°</title>
+<g class="progression-datum" data-date="2026-04-09" data-date-label="Apr 9, 2026" data-method="Scal3R" data-value="76.51°" data-record="0" data-x="279.32" data-y="88.48" transform="translate(279.32 88.48)">
+<title>Scal3R · Apr 9, 2026 · 76.51°</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="8" y="0" text-anchor="start" dominant-baseline="central">Scal3R</text>
+<text class="progression-label" x="9" y="0" text-anchor="start" dominant-baseline="central">Scal3R</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2604.14141" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LingBot-Map 1.0 in a new tab">
-<g class="progression-datum is-record" data-date="2026-04-15" data-date-label="Apr 15, 2026" data-method="LingBot-Map 1.0" data-value="20.18°" data-record="1" data-x="272.8" data-y="154.58" transform="translate(272.8 154.58)">
-<title>LingBot-Map 1.0 · Apr 15, 2026 · 20.18° · new best</title>
+<g class="progression-datum is-record" data-date="2026-04-15" data-date-label="Apr 15, 2026" data-method="LingBot-Map 1.0" data-value="20.60°" data-record="1" data-x="283.16" data-y="181.67" transform="translate(283.16 181.67)">
+<title>LingBot-Map 1.0 · Apr 15, 2026 · 20.60° · new best</title>
 <circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-4.8" y="16" text-anchor="end" dominant-baseline="central">LingBot-Map 1.0</text>
+<text class="progression-label" x="-10.61" y="10.61" text-anchor="end" dominant-baseline="central">LingBot-Map 1.0</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2608.15260" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Align in a new tab">
+<g class="progression-datum" data-date="2026-08-15" data-date-label="Aug 15, 2026" data-method="VGGT-Align" data-value="79.74°" data-record="0" data-x="361.17" data-y="83.1" transform="translate(361.17 83.1)">
+<title>VGGT-Align · Aug 15, 2026 · 79.74°</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="9" y="0" text-anchor="start" dominant-baseline="central">VGGT-Align</text>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2609.15795" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open SURE-Map in a new tab">
+<g class="progression-datum" data-date="2026-09-14" data-date-label="Sep 14, 2026" data-method="SURE-Map" data-value="56.32°" data-record="0" data-x="380.35" data-y="122.13" transform="translate(380.35 122.13)">
+<title>SURE-Map · Sep 14, 2026 · 56.32°</title>
+<circle class="complexity-point" r="3.0"/>
+<text class="progression-label" x="-8.69" y="2.33" text-anchor="end" dominant-baseline="central">SURE-Map</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2609.19518" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open AMB3R-SLAM in a new tab">
-<g class="progression-datum" data-date="2026-09-17" data-date-label="Sep 17, 2026" data-method="AMB3R-SLAM" data-value="21.29°" data-record="0" data-x="387.33" data-y="152.16" transform="translate(387.33 152.16)">
-<title>AMB3R-SLAM · Sep 17, 2026 · 21.29°</title>
-<circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-24" y="-27.2" text-anchor="end" dominant-baseline="central">AMB3R-SLAM</text>
+<g class="progression-datum is-record" data-date="2026-09-17" data-date-label="Sep 17, 2026" data-method="AMB3R-SLAM" data-value="18.93°" data-record="1" data-x="382.27" data-y="184.45" transform="translate(382.27 184.45)">
+<title>AMB3R-SLAM · Sep 17, 2026 · 18.93° · new best</title>
+<circle class="complexity-point is-record" r="4.4"/>
+<text class="progression-label" x="-11.26" y="6.5" text-anchor="end" dominant-baseline="central">AMB3R-SLAM</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2610.01927" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open CLoSeR in a new tab">
-<g class="progression-datum" data-date="2026-10-01" data-date-label="Oct 1, 2026" data-method="CLoSeR" data-value="43.42°" data-record="0" data-x="397.67" data-y="103.92" transform="translate(397.67 103.92)">
-<title>CLoSeR · Oct 1, 2026 · 43.42°</title>
+<g class="progression-datum" data-date="2026-10-01" data-date-label="Oct 1, 2026" data-method="CLoSeR" data-value="49.22°" data-record="0" data-x="391.22" data-y="133.97" transform="translate(391.22 133.97)">
+<title>CLoSeR · Oct 1, 2026 · 49.22°</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-6.4" y="-8" text-anchor="end" dominant-baseline="central">CLoSeR</text>
+<text class="progression-label" x="8.69" y="-2.33" text-anchor="start" dominant-baseline="central">CLoSeR</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2611.07555" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open MetricTrail + LC in a new tab">
-<g class="progression-datum is-record" data-date="2026-11-05" data-date-label="Nov 5, 2026" data-method="MetricTrail + LC" data-value="6.37°" data-record="1" data-x="423.53" data-y="184.68" transform="translate(423.53 184.68)">
-<title>MetricTrail + LC · Nov 5, 2026 · 6.37° · new best</title>
+<g class="progression-datum is-record" data-date="2026-11-05" data-date-label="Nov 5, 2026" data-method="MetricTrail + LC" data-value="13.14°" data-record="1" data-x="413.6" data-y="194.1" transform="translate(413.6 194.1)">
+<title>MetricTrail + LC · Nov 5, 2026 · 13.14° · new best</title>
 <circle class="complexity-point is-record" r="4.4"/>
-<text class="progression-label" x="-8" y="11.2" text-anchor="end" dominant-baseline="central">MetricTrail + LC</text>
+<text class="progression-label" x="-14.14" y="14.14" text-anchor="end" dominant-baseline="central">MetricTrail + LC</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2611.36099" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LingBot-Map 2.0 in a new tab">
-<g class="progression-datum" data-date="2026-11-26" data-date-label="Nov 26, 2026" data-method="LingBot-Map 2.0" data-value="18.05°" data-record="0" data-x="439.05" data-y="159.22" transform="translate(439.05 159.22)">
-<title>LingBot-Map 2.0 · Nov 26, 2026 · 18.05°</title>
+<g class="progression-datum" data-date="2026-11-26" data-date-label="Nov 26, 2026" data-method="LingBot-Map 2.0" data-value="17.72°" data-record="0" data-x="427.03" data-y="186.47" transform="translate(427.03 186.47)">
+<title>LingBot-Map 2.0 · Nov 26, 2026 · 17.72°</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-8" y="-22.4" text-anchor="end" dominant-baseline="central">LingBot-Map 2.0</text>
+<text class="progression-label" x="0" y="-36" text-anchor="end" dominant-baseline="central">LingBot-Map 2.0</text>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2611.41137" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long++ (π³) in a new tab">
-<g class="progression-datum" data-date="2026-11-30" data-date-label="Nov 30, 2026" data-method="VGGT-Long++ (π³)" data-value="11.02°" data-record="0" data-x="442.01" data-y="174.54" transform="translate(442.01 174.54)">
-<title>VGGT-Long++ (π³) · Nov 30, 2026 · 11.02°</title>
+<g class="progression-datum" data-date="2026-11-30" data-date-label="Nov 30, 2026" data-method="VGGT-Long++ (π³)" data-value="15.80°" data-record="0" data-x="429.59" data-y="189.67" transform="translate(429.59 189.67)">
+<title>VGGT-Long++ (π³) · Nov 30, 2026 · 15.80°</title>
 <circle class="complexity-point" r="3.0"/>
-<text class="progression-label" x="-8" y="-16" text-anchor="end" dominant-baseline="central">VGGT-Long++ (π³)</text>
+<text class="progression-label" x="0" y="-22" text-anchor="end" dominant-baseline="central">VGGT-Long++ (π³)</text>
 </g>
-</a><a class="progression-link" href="https://arxiv.org/abs/2507.16443" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long in a new tab">
-<g class="progression-datum progression-excluded" data-date="2025-07-22" data-date-label="Jul 22, 2025" data-method="VGGT-Long" data-record="0" data-excluded="1" data-reason="Failed" data-x="75.52" data-y="22" transform="translate(75.52 22)">
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2505.12549" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-SLAM 1.0 in a new tab">
+<g class="progression-datum progression-excluded" data-date="2025-05-18" data-date-label="May 18, 2025" data-method="VGGT-SLAM 1.0" data-record="0" data-excluded="1" data-reason="Tracking failure" data-x="70.87" data-y="22" transform="translate(70.87 22)">
+<title>VGGT-SLAM 1.0 · May 18, 2025 · Excluded: Tracking failure</title>
+<path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
+</g>
+</a>
+<a class="progression-link" href="https://arxiv.org/abs/2507.16443" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Long in a new tab">
+<g class="progression-datum progression-excluded" data-date="2025-07-22" data-date-label="Jul 22, 2025" data-method="VGGT-Long" data-record="0" data-excluded="1" data-reason="Failed" data-x="112.43" data-y="22" transform="translate(112.43 22)">
 <title>VGGT-Long · Jul 22, 2025 · Excluded: Failed</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2603.02351" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open MERG3R in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-03-02" data-date-label="Mar 2, 2026" data-method="MERG3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="240.29" data-y="22" transform="translate(240.29 22)">
+<g class="progression-datum progression-excluded" data-date="2026-03-02" data-date-label="Mar 2, 2026" data-method="MERG3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="255.02" data-y="22" transform="translate(255.02 22)">
 <title>MERG3R · Mar 2, 2026 · Excluded: Out-of-Memory</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2605.23889" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open HorizonStream + LC in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-05-22" data-date-label="May 22, 2026" data-method="HorizonStream + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="300.14" data-y="22" transform="translate(300.14 22)">
+<g class="progression-datum progression-excluded" data-date="2026-05-22" data-date-label="May 22, 2026" data-method="HorizonStream + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="306.82" data-y="22" transform="translate(306.82 22)">
 <title>HorizonStream + LC · May 22, 2026 · Excluded: Failed</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
 <a class="progression-link" href="https://arxiv.org/abs/2607.09225" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open Glob3R in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-07-10" data-date-label="Jul 10, 2026" data-method="Glob3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="336.34" data-y="22" transform="translate(336.34 22)">
+<g class="progression-datum progression-excluded" data-date="2026-07-10" data-date-label="Jul 10, 2026" data-method="Glob3R" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="338.15" data-y="22" transform="translate(338.15 22)">
 <title>Glob3R · Jul 10, 2026 · Excluded: Out-of-Memory</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
-<a class="progression-link" href="https://arxiv.org/abs/2608.15260" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open VGGT-Align in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-08-15" data-date-label="Aug 15, 2026" data-method="VGGT-Align" data-record="0" data-excluded="1" data-reason="Missing" data-x="362.94" data-y="22" transform="translate(362.94 22)">
-<title>VGGT-Align · Aug 15, 2026 · Excluded: Missing</title>
+<a class="progression-link" href="https://arxiv.org/abs/2608.27529" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open ABot-Recon + LC in a new tab">
+<g class="progression-datum progression-excluded" data-date="2026-08-27" data-date-label="Aug 27, 2026" data-method="ABot-Recon + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="368.84" data-y="22" transform="translate(368.84 22)">
+<title>ABot-Recon + LC · Aug 27, 2026 · Excluded: Failed</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
-<a class="progression-link" href="https://arxiv.org/abs/2608.27529" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open ABot-Recon + LC in a new tab">
-<g class="progression-datum progression-excluded" data-date="2026-08-27" data-date-label="Aug 27, 2026" data-method="ABot-Recon + LC" data-record="0" data-excluded="1" data-reason="Failed" data-x="371.81" data-y="22" transform="translate(371.81 22)">
-<title>ABot-Recon + LC · Aug 27, 2026 · Excluded: Failed</title>
+<a class="progression-link" href="https://arxiv.org/abs/2612.10865" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-label="Open LoopMap in a new tab">
+<g class="progression-datum progression-excluded" data-date="2026-12-07" data-date-label="Dec 7, 2026" data-method="LoopMap" data-record="0" data-excluded="1" data-reason="Out-of-Memory" data-x="434.06" data-y="22" transform="translate(434.06 22)">
+<title>LoopMap · Dec 7, 2026 · Excluded: Out-of-Memory</title>
 <path class="progression-excluded-x" d="M-3.2 -3.2L3.2 3.2M-3.2 3.2L3.2 -3.2"/>
 </g>
 </a>
